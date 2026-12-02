@@ -705,6 +705,36 @@ body::after{
 @keyframes fogDriftB{from{transform:translate3d(2.0%,1.0%,0) scale(1.06)}to{transform:translate3d(-2.4%,-1.4%,0) scale(1.02)}}
 @media (prefers-reduced-motion: reduce){body::before,body::after{animation:none}}
 </style>
+<style id="bg-glow-flow">
+/* Stronger neon atmosphere (Joey, Dec 2): the fog/glow layers breathe harder,
+   drift wider, and a spectrum sheen flows across the grid behind everything.
+   Still subtle — same layers, more life. Overrides site-atmosphere values. */
+body::before{
+  background:
+    linear-gradient(rgba(103,232,249,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(167,139,250,.045) 1px, transparent 1px),
+    radial-gradient(700px 340px at 18% 26%, rgba(190,240,255,.095), rgba(190,240,255,0) 70%),
+    radial-gradient(900px 420px at 82% 68%, rgba(216,180,254,.075), rgba(216,180,254,0) 70%);
+  background-size:44px 44px,44px 44px,auto,auto;
+  animation:fogDriftA2 60s ease-in-out infinite alternate, hueFlow 52s ease-in-out infinite alternate, gridBreath 7s ease-in-out infinite alternate;
+}
+body::after{
+  background:
+    linear-gradient(115deg, rgba(34,211,238,0) 32%, rgba(34,211,238,.075) 44%, rgba(167,139,250,.085) 52%, rgba(240,171,252,.07) 60%, rgba(34,211,238,0) 72%),
+    radial-gradient(560px 280px at 62% 18%, rgba(165,243,252,.07), rgba(165,243,252,0) 70%),
+    radial-gradient(760px 360px at 30% 82%, rgba(240,171,252,.06), rgba(240,171,252,0) 70%);
+  background-size:260% 260%,auto,auto;
+  background-position:110% 0,0 0,0 0;
+  animation:fogDriftB2 80s ease-in-out infinite alternate, sheenFlow 24s linear infinite, hueFlow 64s ease-in-out infinite alternate-reverse;
+}
+@keyframes fogDriftA2{from{transform:translate3d(-4.4%,-2.4%,0) scale(1.04)}to{transform:translate3d(4.6%,2.6%,0) scale(1.1)}}
+@keyframes fogDriftB2{from{transform:translate3d(4.0%,2.0%,0) scale(1.09)}to{transform:translate3d(-4.6%,-2.6%,0) scale(1.03)}}
+@keyframes hueFlow{from{filter:hue-rotate(-16deg) saturate(1.15)}to{filter:hue-rotate(44deg) saturate(1.3)}}
+@keyframes sheenFlow{from{background-position:110% 0,0 0,0 0}to{background-position:-110% 0,0 0,0 0}}
+@keyframes gridBreath{from{opacity:.62}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){body::before,body::after{animation:none}}
+</style>
+
 <style id="song-links">
 /* Per-song platform logo rows (Joey, Dec 2): glass circles like the header, one row per card */
 .song-links{display:flex;gap:10px;margin-top:10px}
@@ -909,9 +939,11 @@ details.cred-fold[open ]>summary::after{content:"–"}
   <div class="wrap">
     <div class="sec-line" aria-hidden="true"></div>
 
-    <div class="stats" aria-label="Catalogue highlights from Spotify for Artists">
+    <div class="stats" aria-label="Catalogue highlights">
       <div class="stat"><div class="num stream-counter" data-count="6177393" aria-label="6,177,393 streams and views across all platforms">6,177,393</div><div class="lbl">Streams &amp; views across all platforms</div><div class="lbl" id="stats-updated" style="margin-top:4px;font-size:11px;opacity:.75">Updated Dec 1, 2026</div></div>
             <div class="stat"><div class="num">77</div><div class="lbl">Tracks across 44 releases in the full catalogue</div></div>
+      <div class="stat"><div class="num" aria-label="11.6 thousand listener playlists in the last 12 months, per Spotify for Artists">11.6K</div><div class="lbl">Playlists featuring the catalogue in the last 12 months</div></div>
+      <div class="stat"><div class="num">1,002,828</div><div class="lbl">Total views on YouTube</div></div>
     </div>
 
     <p class="stats-src">Counted from Spotify for Artists, YouTube, Apple Music, Amazon Music and Boomplay.</p> <div class="filters" role="group" aria-label="Filter tracks">
@@ -1735,5 +1767,30 @@ document.querySelectorAll('.track-grid,.more-grid').forEach(function(grid){
 
 
 <script data-goatcounter="https://joeyflats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style id="holo-translucency">
+/* More translucent glass (Joey, Dec 2): every holo surface lets more of the
+   atmosphere show through. Borders and text stay as they are. */
+.track,.mini-track,.place,.cbmd,.bio,.credits-group,.video-card,.catalog,.store-grid,.stat{
+  background-image:linear-gradient(180deg,rgba(165,243,252,.09),rgba(165,243,252,0) 42%),
+  repeating-linear-gradient(0deg,rgba(165,243,252,.028) 0 1px,transparent 1px 3px),
+  linear-gradient(135deg,rgba(34,211,238,.09),rgba(45,212,191,.05) 55%,rgba(124,58,237,.06));
+  background-color:rgba(180,240,255,.02);
+  border-color:rgba(103,232,249,.38);
+  box-shadow:inset 0 1px 0 rgba(207,250,254,.22),inset 0 0 14px rgba(34,211,238,.08),0 0 12px rgba(34,211,238,.06);
+  backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%)}
+@media (hover:hover) and (pointer:fine){
+  .track:hover,.mini-track:hover,.place:hover,.cbmd:hover,.bio:hover,.credits-group:hover,.video-card:hover,.catalog:hover,.store-grid:hover,.stat:hover{
+    background-color:rgba(190,245,255,.05);
+    box-shadow:inset 0 1px 0 rgba(207,250,254,.4),inset 0 0 22px rgba(34,211,238,.2),0 0 26px rgba(34,211,238,.22)}
+}
+.btn{background:linear-gradient(135deg,rgba(103,232,249,.07),rgba(217,70,239,.07));
+  border-color:rgba(103,232,249,.32);
+  box-shadow:0 0 12px rgba(34,211,238,.09),inset 0 0 10px rgba(255,255,255,.03)}
+.btn.primary{background:linear-gradient(135deg,rgba(103,232,249,.18),rgba(217,70,239,.18));
+  border-color:rgba(240,171,252,.45);box-shadow:0 0 18px rgba(217,70,239,.15),inset 0 0 12px rgba(255,255,255,.05)}
+nav.site a.cta{background:linear-gradient(135deg,rgba(103,232,249,.09),rgba(217,70,239,.09));border-color:rgba(103,232,249,.36)}
+.chip-btn{background-image:linear-gradient(160deg,rgba(124,58,237,.14),rgba(14,116,233,.08))}
+.soc-btn{background-image:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,0) 46%),linear-gradient(135deg,rgba(34,211,238,.10),rgba(124,58,237,.08))}
+</style>
 </body>
 </html>
