@@ -578,6 +578,30 @@ nav.site a.cta:hover{opacity:1;border-color:rgba(240,171,252,.9);
   .track-grid,.more-grid{grid-template-columns:1fr}
 }
 </style>
+<style id="holo-text">
+/* Credits boxes: inner text in the holographic cyan family to match the glass */
+.credits-group .credits-group-head h3{color:#eafcff;text-shadow:0 0 14px rgba(103,232,249,.45),0 0 3px rgba(103,232,249,.55)}
+.credits-group .credits-group-head span{color:#67e8f9;text-shadow:0 0 10px rgba(103,232,249,.5)}
+.credits-group .credit-role{color:#7ee7fc;text-shadow:0 0 8px rgba(103,232,249,.45)}
+.credits-group .credit-song{color:#f2feff}
+.credits-group .credit-song span{color:#a9c9dc}
+.credits-group .credit-year{color:#8fd8ec;text-shadow:0 0 10px rgba(103,232,249,.35)}
+.credits-group .credits-list{border-color:rgba(103,232,249,.28)}
+.credits-group .credit-row{border-bottom-color:rgba(103,232,249,.14)}
+</style>
+<style id="bg-texture">
+/* Deep black, textured: faint holo grid + projector glow + fine grain */
+body{
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(34,211,238,.07), rgba(34,211,238,0) 60%),
+    radial-gradient(900px 600px at 85% 110%, rgba(178,107,255,.05), rgba(178,107,255,0) 60%),
+    linear-gradient(rgba(103,232,249,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103,232,249,.045) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  background-size:auto,auto,44px 44px,44px 44px,140px 140px;
+  background-attachment:fixed;
+}
+</style>
 </head>
 <body>
 
