@@ -886,6 +886,14 @@ details.cred-fold[open ]>summary::after{content:"–"}
   .track .player{grid-column:1/-1}
 }
 </style>
+<style id="mc-form-style">
+.mc-strip{margin:28px auto 0;max-width:640px;text-align:center}
+.mc-form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.mc-form input[type=email]{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:11px 18px;color:inherit;font:inherit;min-width:260px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.mc-form input[type=email]::placeholder{color:inherit;opacity:.55}
+.mc-panel{margin-top:22px;padding:18px;border:1px solid rgba(255,255,255,.22);border-radius:16px;background:rgba(255,255,255,.05);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.mc-hp{position:absolute;left:-5000px}
+</style>
 </head>
 <body>
 
@@ -1037,6 +1045,14 @@ details.cred-fold[open ]>summary::after{content:"–"}
       </article>
     </div>
     <p class="no-results" id="noResults" hidden>No tracks match that filter yet.</p>
+    <div class="mc-strip">
+      <p><b>New music first.</b> Join the mailing list — no spam, just releases.</p>
+      <form class="mc-form" action="https://online.us6.list-manage.com/subscribe/post?u=532ee2e066517b4ca35523ee3&amp;id=49b9b011f0&amp;f_id=0093f3e0f0" method="post" target="_blank">
+        <input type="email" name="EMAIL" required placeholder="Your email address" aria-label="Email address">
+        <div class="mc-hp" aria-hidden="true"><input type="text" name="b_532ee2e066517b4ca35523ee3_49b9b011f0" tabindex="-1" value=""></div>
+        <button type="submit" class="btn primary">Join the list</button>
+      </form>
+    </div>
   </div>
 </section>
 <!-- ================= FEATURED ON ================= -->
@@ -1549,7 +1565,15 @@ details.cred-fold[open ]>summary::after{content:"–"}
     <div class="contact-grid">
       <div>
         <p><b>Booking, press, playlists, and sync</b> — all business goes to Joey directly by email. Sync licensing inquiries welcome: <b>non-exclusive only</b>, Joey keeps 100% of his publishing and owns his masters. Content ID is delivered across the full catalogue via Vydia.</p>
-        <p>Fans: the fastest way to hear about new music is to follow on Spotify, Instagram, TikTok, or YouTube — or email with the subject “Mailing list” and you'll be added when the list launches.</p>
+        <p>Fans: the fastest way to hear about new music is to follow on Spotify, Instagram, TikTok, or YouTube — or join the mailing list:</p>
+        <div class="mc-panel">
+          <p><b>Join the mailing list</b> — new songs, videos and Bandcamp Friday deals, straight to your inbox.</p>
+          <form class="mc-form" action="https://online.us6.list-manage.com/subscribe/post?u=532ee2e066517b4ca35523ee3&amp;id=49b9b011f0&amp;f_id=0093f3e0f0" method="post" target="_blank">
+            <input type="email" name="EMAIL" required placeholder="Your email address" aria-label="Email address">
+            <div class="mc-hp" aria-hidden="true"><input type="text" name="b_532ee2e066517b4ca35523ee3_49b9b011f0" tabindex="-1" value=""></div>
+            <button type="submit" class="btn primary">Subscribe</button>
+          </form>
+        </div>
         <div class="btn-row">
           <a class="btn primary" href="mailto:Joey.flats18@gmail.com">Email Joey.flats18@gmail.com</a>
           <button type="button" class="btn" id="copyEmail">Copy email address</button>
