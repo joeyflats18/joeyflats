@@ -845,6 +845,17 @@ details.cred-fold[open ]>summary::after{content:"–"}
   nav.site .wrap{flex-wrap:nowrap !important;overflow-x:auto !important;justify-content:flex-start !important;scrollbar-width:none}
 }
 </style>
+
+<style id="menu-pass-fix">
+/* Menu pass fix (Dec 2): an older block hid the main tracks' cover art
+   (.track img{display:none}) and the base layout spans the player full width.
+   Restore the cover and keep the player in its row column on desktop. */
+.track img{display:block}
+.track .player{grid-column:auto}
+@media (max-width:820px){
+  .track .player{grid-column:1/-1}
+}
+</style>
 </head>
 <body>
 
