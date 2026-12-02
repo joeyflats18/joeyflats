@@ -572,6 +572,12 @@ nav.site a.cta:hover{opacity:1;border-color:rgba(240,171,252,.9);
   .credit-row:hover{background:rgba(103,232,249,.07)}
 }
 </style>
+<style id="mobile-player-fix">
+/* Phones: single-column cards so Spotify players render at full width instead of clipping */
+@media (max-width:680px){
+  .track-grid,.more-grid{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
 
