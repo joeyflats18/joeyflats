@@ -345,13 +345,13 @@ main>section:nth-child(even) .sec-head .sec-note{text-align:right}
 main>section:nth-child(even) .sec-head::before{left:auto;right:0}
 #music .sec-head::before{content:"Chapter 01 — The Sound"}
 #featured .sec-head::before{content:"Chapter 02 — The Spotlight"}
-#story .sec-head::before{content:"Chapter 03 — The Story"}
-#placements .sec-head::before{content:"Chapter 04 — The Reach"}
-#credits .sec-head::before{content:"Chapter 05 — The Credits"}
-#videos .sec-head::before{content:"Chapter 06 — The Visuals"}
 
-#store .sec-head::before{content:"Chapter 07 — The Store"}
-#contact .sec-head::before{content:"Chapter 08 — Connect"}
+#placements .sec-head::before{content:"Chapter 03 — The Reach"}
+#credits .sec-head::before{content:"Chapter 04 — The Credits"}
+#videos .sec-head::before{content:"Chapter 05 — The Visuals"}
+
+#store .sec-head::before{content:"Chapter 06 — The Store"}
+#contact .sec-head::before{content:"Chapter 07 — Connect"}
 /* story band goes photo-forward */
 .story-grid{align-items:stretch}
 .story-photos img{height:100%;object-fit:cover;border-radius:16px;
@@ -709,6 +709,65 @@ body::after{
 /* Per-song platform logo rows (Joey, Dec 2): glass circles like the header, one row per card */
 .song-links{display:flex;gap:10px;margin-top:10px}
 .soc-btn.mini{width:38px;height:38px;flex:none}
+</style>
+<style id="thisweek-css">
+/* Chapter 03 compacted (Joey, Dec 2): weekly placements folded in, tighter cards */
+#thisweek{margin:6px 0 22px}
+.tw-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.tw-head h3{margin:0;font-size:19px}
+.tw-note{margin:10px 0 0;font-size:13.5px;opacity:.75}
+.tw-list{display:grid;gap:8px}
+@media (min-width:900px){.tw-list{grid-template-columns:1fr 1fr}}
+.tw-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 13px;border-radius:12px}
+.tw-song{font-weight:700;font-size:15px}
+.tw-outlet{color:var(--accent2,#67e8f9);font-weight:700;font-size:15px}
+.tw-detail{opacity:.85;font-size:14.5px}
+.tw-date{margin-left:auto}
+#placements .place-grid{gap:12px}
+#placements .place{padding:14px 16px}
+#placements .place h3{margin:4px 0 6px;font-size:17px}
+#placements .place p{margin:0;font-size:14.5px}
+</style>
+<style id="hero-photo-fix">
+/* Header photos re-centred on Joey's head (Joey, Dec 2) — cover was centre-cropping the top of his head off */
+.hero-slides img{object-position:50% 8%}
+.hero-slides img:nth-child(1){object-position:47% 6%}
+.hero-slides img:nth-child(2){object-position:50% 0%}
+.hero-slides img:nth-child(3){object-position:64% 8%}
+.hero-slides img:nth-child(4){object-position:47% 4%}
+</style>
+<style id="minimal-pass">
+/* Minimal pass (Joey, Dec 2): same synthwave + holo theme, far less noise.
+   Glass pills instead of gradient slabs, no button flicker, one hero action. */
+.btn{border-radius:999px;clip-path:none;
+  background:linear-gradient(135deg,rgba(103,232,249,.13),rgba(217,70,239,.13));
+  border:1px solid rgba(103,232,249,.45);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:0 0 16px rgba(34,211,238,.14),inset 0 0 12px rgba(255,255,255,.05);
+  animation:none;letter-spacing:.05em}
+.btn.primary{background:linear-gradient(135deg,rgba(103,232,249,.30),rgba(217,70,239,.30));
+  border-color:rgba(240,171,252,.6);box-shadow:0 0 22px rgba(217,70,239,.22),inset 0 0 14px rgba(255,255,255,.07)}
+nav.site a.cta{border-radius:999px;
+  background:linear-gradient(135deg,rgba(103,232,249,.16),rgba(217,70,239,.16));
+  border:1px solid rgba(103,232,249,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-textlink{display:inline-flex;align-items:center;min-height:42px;padding:10px 6px;
+  color:var(--ink);opacity:.82;text-decoration:none;font-weight:600;letter-spacing:.04em}
+.hero-textlink:hover{opacity:1;text-decoration:underline}
+@media (max-width:680px){
+  nav.site .wrap{justify-content:center;flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+  nav.site a{padding:8px 9px;font-size:12.5px;min-height:36px}
+  nav.site .hero-logo{margin-right:4px}
+  .hero-grid{min-height:0;padding:46px 0 40px}
+  header.hero::after{background:linear-gradient(180deg,rgba(2,2,7,.52),rgba(2,2,7,.30) 55%,rgba(2,2,7,.55))}
+  .hero-kicker{font-size:10px;letter-spacing:.22em;text-align:center}
+  .hero-name-row{justify-content:center}
+  .hero-name{font-size:13.2vw;letter-spacing:.02em;text-align:center}
+  .hero-line{text-align:center;font-size:18.5px;line-height:1.5;max-width:30ch;margin:16px auto 4px}
+  .btn-row{justify-content:center;gap:10px;margin-top:18px}
+  .social-icons{justify-content:center;gap:10px}
+  .social-icons .soc-btn{width:40px;height:40px}
+  .hero-meta{justify-content:center;text-align:center;font-size:11.5px;opacity:.78;row-gap:4px}
+}
 </style>
 <style id="story-page">
 #story .sec-head::before{content:"The Story"}

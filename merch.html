@@ -693,6 +693,55 @@ section{padding:54px 0}
 .sw.on{border-color:#67e8f9;box-shadow:0 0 10px rgba(34,211,238,.65)}
 .sw-label{font-size:13px;color:#a5f3fc;font-weight:700;margin-right:2px}
 </style>
+<style id="merch-pink">
+/* Merch reskin (Joey, Dec 2): pinkish white, no EQ bars, soft pink fog for movement */
+:root{--bg:#fff7fa;--bg2:#ffedf4;--ink:#47263a;--muted:#96617e;--faint:#c093aa;--line:rgba(219,112,165,.38);--surface:rgba(255,255,255,.78);--accent:#e7549a;--accent2:#d63384}
+html{background:#fff7fa}
+body{background-color:#fff7fa;color:var(--ink);
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(255,150,195,.20), rgba(255,150,195,0) 60%),
+    radial-gradient(900px 600px at 85% 110%, rgba(255,190,220,.16), rgba(255,190,220,0) 60%),
+    linear-gradient(rgba(219,112,165,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(219,112,165,.055) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  background-size:auto,auto,44px 44px,44px 44px,140px 140px;
+  background-attachment:fixed;}
+body::before{content:"";position:fixed;inset:-12%;z-index:2;pointer-events:none;
+  background:radial-gradient(700px 340px at 18% 26%, rgba(255,170,210,.16), rgba(255,170,210,0) 70%),radial-gradient(900px 420px at 82% 68%, rgba(255,210,230,.13), rgba(255,210,230,0) 70%);
+  animation:merchFogA 85s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:-12%;z-index:2;pointer-events:none;
+  background:radial-gradient(560px 280px at 62% 18%, rgba(255,255,255,.20), rgba(255,255,255,0) 70%),radial-gradient(760px 360px at 30% 82%, rgba(255,170,210,.11), rgba(255,170,210,0) 70%);
+  animation:merchFogB 115s ease-in-out infinite alternate}
+@keyframes merchFogA{from{transform:translate3d(-2.2%,-1.2%,0) scale(1.03)}to{transform:translate3d(2.4%,1.4%,0) scale(1.07)}}
+@keyframes merchFogB{from{transform:translate3d(2.0%,1.0%,0) scale(1.06)}to{transform:translate3d(-2.4%,-1.4%,0) scale(1.02)}}
+@media (prefers-reduced-motion: reduce){body::before,body::after{animation:none}}
+.mini-track h3::after{content:none !important;animation:none !important}
+nav.site{background:rgba(255,247,250,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.site a{color:#7c3f5f}
+.hero-kicker{color:#d63384}
+.mini-track{background:linear-gradient(180deg,rgba(255,255,255,.90),rgba(255,238,245,.82));border-color:rgba(219,112,165,.35)}
+.mini-track:hover{border-color:rgba(231,84,154,.75)}
+.mini-track h3{color:#47263a}
+.mini-track p{color:#7c5468}
+.fact{background:rgba(231,84,154,.12);color:#a03d6d}
+.mini-track .cat{color:#d63384}
+.mockup{border-color:rgba(219,112,165,.35)}
+.chip-btn{background:rgba(255,255,255,.75);color:#7c3f5f;border-color:rgba(219,112,165,.45)}
+.chip-btn[aria-pressed="true"]{background:#e7549a;color:#fff;border-color:#e7549a}
+.free-chip{border-color:rgba(231,84,154,.55);color:#c22b78;background:rgba(231,84,154,.08)}
+.sw{width:32px;height:32px;border-color:rgba(255,255,255,.95);box-shadow:0 1px 5px rgba(160,61,109,.35)}
+.sw.on{border-color:#e7549a;box-shadow:0 0 0 2px #fff,0 0 12px rgba(231,84,154,.55)}
+.sw-label{color:#a03d6d}
+.btn{background:rgba(255,255,255,.8);color:#a03d6d;border-color:rgba(219,112,165,.55)}
+footer{color:#96617e}
+</style>
+<style id="merch-minimal">
+.btn{border-radius:999px}
+@media (max-width:680px){
+  nav.site .wrap{justify-content:center;flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+  nav.site a{padding:8px 9px;font-size:12.5px;min-height:36px}
+}
+</style>
 </head>
 <body>
 
@@ -700,11 +749,11 @@ section{padding:54px 0}
   <div class="wrap">
     <a href="index.html">Home</a>
     <a href="index.html#music">Music</a>
-    <a href="index.html#story">Story</a>
+    <a href="story.html">Story</a>
     <a href="index.html#placements">Placements</a>
     <a href="index.html#credits">Credits</a>
     <a href="index.html#videos">Videos</a>
-    <a href="index.html#gudu">Gūdu</a>
+    
     <a href="merch.html" aria-current="page">Merch</a>
     <a class="cta" href="index.html#contact">Contact</a>
   </div>
@@ -739,45 +788,49 @@ section{padding:54px 0}
         <h3>All I Need Tee</h3>
         <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
         <p>The pop-art cover up front, the chorus down the back: “All I need is your loving…”</p>
-        <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue"></button></div>
+        <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-allineed-front.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-allineed-white.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-allineed-icy.webp"></button></div>
       </article>
 <article class="mini-track" data-cat="shirts">
         <img class="mockup" src="merch-assets/mockup-tee-cbmd-front.webp" alt="Can’t Bring Me Down tee — front">
         <h3>Can’t Bring Me Down Tee</h3>
         <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
         <p>The refusal-to-fold anthem across the chest. Heavyweight tee, printed when you order.</p>
-      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue"></button></div>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-cbmd-front.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-cbmd-white.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-cbmd-icy.webp"></button></div>
       </article>
       <article class="mini-track" data-cat="shirts">
         <img class="mockup" src="merch-assets/mockup-tee-itt-white.webp" alt="It Takes Time tee in white — hourglass cover art">
         <h3>It Takes Time Tee</h3>
         <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
         <p>The hourglass album art, front and center. Every skull and flower, exactly as released.</p>
-      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#f2f2f2" aria-label="White"></button><button type="button" class="sw" style="background:#141414" aria-label="Black"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue"></button></div>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-itt-white.webp"></button><button type="button" class="sw" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-itt-black.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-itt-icy.webp"></button></div>
       </article>
-      <article class="mini-track" data-cat="shirts">
+      <article class="mini-track" data-cat="shirts"><img class="mockup" src="merch-assets/mockup-tee-gudu.webp" alt="Gūdu tee — black, embroidered panda with blue umbrella" loading="lazy">
+        
         <h3>Gūdu — Lonely Lofi Tee</h3>
         <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
         <p>The lofi alias gets its own shirt. Soft print, late-night colors.</p>
       </article>
-      <article class="mini-track" data-cat="hats">
+      <article class="mini-track" data-cat="hats"><img class="mockup" src="merch-assets/mockup-cap-gudu.webp" alt="GŪDŪ embroidered cap — black with pink lettering" loading="lazy">
+        
         <h3>GŪDŪ Embroidered Cap</h3>
         <div class="facts"><span class="fact cat">Hats</span><span class="fact">Made to order</span></div>
         <p>Icy thread on black. The macron is stitched, not printed — it is not going anywhere.</p>
       </article>
       <article class="mini-track" data-cat="hats">
-        <img class="mockup" src="merch-assets/mockup-caps-lineup.webp" alt="Joey Flats logo snapback in black, icy blue, white and purple">
+        <img class="mockup" src="merch-assets/mockup-cap-black.webp" alt="Joey Flats logo snapback in black, icy blue, white and purple">
         <h3>Joey Flats Snapback</h3>
         <div class="facts"><span class="fact cat">Hats</span><span class="fact">Made to order</span></div>
         <p>The logo hit, clean and simple. One size, structured crown.</p>
-      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White"></button><button type="button" class="sw" style="background:#5b2a86" aria-label="Purple"></button></div>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-cap-black.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-cap-icy.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-cap-white.webp"></button><button type="button" class="sw" style="background:#5b2a86" aria-label="Purple" data-img="merch-assets/mockup-cap-purple.webp"></button></div>
       </article>
-      <article class="mini-track" data-cat="sweatpants">
+      <article class="mini-track" data-cat="sweatpants"><img class="mockup" src="merch-assets/mockup-sweats-lonelylofi.webp" alt="Lonely Lofi sweatpants — charcoal with panda embroidery" loading="lazy">
+        
         <h3>Lonely Lofi Sweatpants</h3>
         <div class="facts"><span class="fact cat">Sweatpants</span><span class="fact">Made to order</span></div>
         <p>Studio uniform. Small Gūdu mark down the leg, fleece inside.</p>
       </article>
-      <article class="mini-track" data-cat="sweatpants">
+      <article class="mini-track" data-cat="sweatpants"><img class="mockup" src="merch-assets/mockup-sweats-itt.webp" alt="It Takes Time sweatpants — black with gold leg lettering" loading="lazy">
+        
         <h3>It Takes Time Sweatpants</h3>
         <div class="facts"><span class="fact cat">Sweatpants</span><span class="fact">Made to order</span></div>
         <p>Hourglass hit at the pocket. For the days that take their time.</p>
@@ -788,42 +841,50 @@ section{padding:54px 0}
         <div class="facts"><span class="fact cat">Jackets</span><span class="fact">Made to order</span></div>
         <p>The pop-art cover across the whole back, with “All I need is your loving” underneath.</p>
       </article>
-      <article class="mini-track" data-cat="jackets">
+      <article class="mini-track" data-cat="jackets"><img class="mockup" src="merch-assets/mockup-jacket-cbmd.webp" alt="Can’t Bring Me Down windbreaker — back print" loading="lazy">
+        
         <h3>Can’t Bring Me Down Windbreaker</h3>
         <div class="facts"><span class="fact cat">Jackets</span><span class="fact">Made to order</span></div>
         <p>Reflective chest mark. Built for Staten Island weather and worse.</p>
       </article>
-      <article class="mini-track" data-cat="dog">
+      <article class="mini-track" data-cat="dog"><img class="mockup" src="merch-assets/mockup-dog-tee-moose.webp" alt="Moose Club dog tee — worn by a happy brown dog" loading="lazy">
+        
         <h3>Moose Club Dog Tee</h3>
         <div class="facts"><span class="fact cat">Dog Clothes</span><span class="fact">Made to order</span></div>
         <p>Named for the studio’s head of security. Your dog joins the club.</p>
       </article>
-      <article class="mini-track" data-cat="dog">
+      <article class="mini-track" data-cat="dog"><img class="mockup" src="merch-assets/mockup-dog-bandana.webp" alt="Gūdu panda dog bandana — navy, on a fluffy white dog" loading="lazy">
+        
         <h3>Gūdu Panda Dog Bandana</h3>
         <div class="facts"><span class="fact cat">Dog Clothes</span><span class="fact">Made to order</span></div>
         <p>The panda with the blue umbrella, sized for a very good dog.</p>
       </article>
-      <article class="mini-track" data-cat="posters">
+      <article class="mini-track" data-cat="posters"><img class="mockup" src="merch-assets/mockup-poster-itt.webp" alt="It Takes Time cover poster — framed" loading="lazy">
+        
         <h3>It Takes Time — Cover Poster</h3>
         <div class="facts"><span class="fact cat">Posters</span><span class="fact">Made to order</span></div>
         <p>The album cover at poster size. Hourglass, skulls, flowers.</p>
       </article>
-      <article class="mini-track" data-cat="posters">
+      <article class="mini-track" data-cat="posters"><img class="mockup" src="merch-assets/mockup-poster-feel.webp" alt="feel cover poster — framed" loading="lazy">
+        
         <h3>feel — Gūdu Cover Poster</h3>
         <div class="facts"><span class="fact cat">Posters</span><span class="fact">Made to order</span></div>
         <p>The neon night street from the feel cover. The lofi wall piece.</p>
       </article>
-      <article class="mini-track" data-cat="posters">
+      <article class="mini-track" data-cat="posters"><img class="mockup" src="merch-assets/mockup-poster-introduction.webp" alt="The Introduction bundle poster — framed" loading="lazy">
+        
         <h3>The Introduction — Bundle Poster</h3>
         <div class="facts"><span class="fact cat">Posters</span><span class="fact">Made to order</span></div>
         <p>The five-song introduction as one print.</p>
       </article>
-      <article class="mini-track" data-cat="stickers">
+      <article class="mini-track" data-cat="stickers"><img class="mockup" src="merch-assets/mockup-stickers-holo.webp" alt="Hologram sticker pack — JF, panda, hourglass, bolt, Joey Flats and Gūdu" loading="lazy">
+        
         <h3>Hologram Sticker Pack</h3>
         <div class="facts"><span class="fact cat">Stickers</span><span class="fact">Made to order</span></div>
         <p>Five holographic stickers — logo, hourglass, panda, and both wordmarks. Holographic, obviously.</p>
       </article>
-      <article class="mini-track" data-cat="stickers">
+      <article class="mini-track" data-cat="stickers"><img class="mockup" src="merch-assets/mockup-sticker-stan.webp" alt="Mister Stan die-cut sticker — grey cat in gold sunglasses" loading="lazy">
+        
         <h3>Mister Stan Sticker</h3>
         <div class="facts"><span class="fact cat">Stickers</span><span class="fact">Made to order</span></div>
         <p>The cat. As a sticker. He would approve, slowly.</p>
@@ -853,6 +914,21 @@ section{padding:54px 0}
     var f=b.getAttribute('data-filter');
     cards.forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-cat')===f)?'':'none';});
   });});
+})();
+</script>
+<script id="merch-swatches-js">
+(function(){
+  document.querySelectorAll('.swatches').forEach(function(sw){
+    var card=sw.closest('article'); if(!card) return;
+    var img=card.querySelector('img.mockup'); if(!img) return;
+    sw.querySelectorAll('.sw').forEach(function(b){
+      b.addEventListener('click',function(){
+        sw.querySelectorAll('.sw').forEach(function(x){x.classList.remove('on');});
+        b.classList.add('on');
+        var src=b.getAttribute('data-img'); if(src) img.src=src;
+      });
+    });
+  });
 })();
 </script>
 </body>
