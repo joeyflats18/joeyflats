@@ -638,6 +638,47 @@ h2.sec-title{letter-spacing:.05em}
 section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !important}
 .sec-note{font-weight:700}
 </style>
+<style id="dec2-fixes">
+/* Dec 2: icy textured top banner + ticker grid, hologram button flicker, slimmer UI, listen-everywhere rows */
+nav.site{
+  background-color:#04070d;
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(34,211,238,.07), rgba(34,211,238,0) 60%),
+    linear-gradient(rgba(103,232,249,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103,232,249,.045) 1px, transparent 1px);
+  background-size:auto,44px 44px,44px 44px;
+  border-bottom:1px solid rgba(103,232,249,.55);
+  box-shadow:0 0 18px rgba(34,211,238,.12);
+  backdrop-filter:blur(8px) saturate(160%);-webkit-backdrop-filter:blur(8px) saturate(160%);
+}
+.ticker{
+  background-image:linear-gradient(rgba(103,232,249,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(103,232,249,.05) 1px,transparent 1px),linear-gradient(180deg, rgba(165,243,252,.15), rgba(165,243,252,0) 46%),linear-gradient(135deg, rgba(34,211,238,.17), rgba(45,212,191,.09) 55%, rgba(14,116,233,.11));
+  background-size:44px 44px,44px 44px,auto,auto;
+}
+@keyframes holoFlicker{
+  0%,100%{opacity:1;filter:brightness(1)}
+  3%{opacity:.82;filter:brightness(1.3)}
+  4.5%{opacity:1;filter:brightness(1)}
+  38%{opacity:1}
+  39%{opacity:.92;filter:brightness(1.15)}
+  40.5%{opacity:1;filter:brightness(1)}
+  71%{opacity:.88}
+  72.5%{opacity:1}
+}
+.btn{animation:holoFlicker 4.6s linear infinite}
+.btn.primary{animation-duration:3.8s}
+.gp-btn{animation-duration:5.4s}
+.listen-btn{animation-duration:5.1s}
+@media (prefers-reduced-motion: reduce){.btn{animation:none}}
+section{padding:54px 0}
+.sec-title{font-size:clamp(31px,4.3vw,45px)}
+.hero-name{font-size:clamp(58px,8.6vw,112px)}
+.track{padding:14px;gap:14px}
+.mini-track{padding:13px 15px}
+.btn{min-height:42px;padding:10px 18px;font-size:14px}
+.listen-row{margin-top:10px}
+.listen-btn{min-height:36px;padding:7px 14px;font-size:13px}
+</style>
 </head>
 <body>
 
@@ -690,7 +731,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
 <section id="music">
   <div class="wrap">
     <div class="sec-head"><h2 class="sec-title">Music</h2></div>
-    <p class="sec-note">The Introduction first — the core catalogue — then the newer singles. Every player below streams the real track on Spotify.</p>
+    <p class="sec-note">The Introduction plus the essential singles — nine tracks. Every player streams the real track, and every song has a button to open it on your own streaming service.</p>
 
     <div class="stats" aria-label="Catalogue highlights from Spotify for Artists">
       <div class="stat"><div class="num stream-counter" data-count="6177393" aria-label="6,177,393 streams and views across all platforms">6,177,393</div><div class="lbl">Streams &amp; views across all platforms</div><div class="lbl" id="stats-updated" style="margin-top:4px;font-size:11px;opacity:.75">Updated Dec 1, 2026</div></div>
@@ -713,6 +754,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
           <p>The breakout. Joey's most-streamed record, still picking up hundreds of playlist adds a month.</p>
         </div>
         <div class="player"><iframe title="Spotify player — Go! by Joey Flats and Rezzy" src="https://open.spotify.com/embed/track/5UvmK0dJ8KVh8XZGzRhWDQ?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/5UvmK0dJ8KVh8XZGzRhWDQ" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
 
       <article class="track" data-clean="clean" data-genre="altpop">
@@ -723,6 +765,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
           <p>Clean, melodic pop — placed on Eric Alper's “360°: The Best Indie Music” playlist.</p>
         </div>
         <div class="player"><iframe title="Spotify player — All I Need by Joey Flats" src="https://open.spotify.com/embed/track/4xq51rvsX5zyJ4lvhTMRvr?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/4xq51rvsX5zyJ4lvhTMRvr" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
 
       <article class="track" data-clean="clean" data-genre="hiphop">
@@ -733,6 +776,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
           <p>Written through housing issues, court, and loss — a refusal to fold. The full story is below.</p>
         </div>
         <div class="player"><iframe title="Spotify player — Can't Bring Me Down by Joey Flats" src="https://open.spotify.com/embed/track/5FZsUpHN9tn1opSkglnDkH?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/5FZsUpHN9tn1opSkglnDkH" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
 
       <article class="track" data-clean="dirty" data-genre="altpop">
@@ -743,6 +787,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
           <p>The other early cornerstone — over 830K streams, living in 1,600+ mostly chill-leaning playlists.</p>
         </div>
         <div class="player"><iframe title="Spotify player — Sleep by Joey Flats" src="https://open.spotify.com/embed/track/5P4KSnV5OhR1c0xryXsToe?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/5P4KSnV5OhR1c0xryXsToe" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
 
       <article class="track" data-clean="clean" data-genre="altpop">
@@ -753,60 +798,34 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
           <p>Clean alternative pop about the space someone leaves behind.</p>
         </div>
         <div class="player"><iframe title="Spotify player — Since You Left by Joey Flats" src="https://open.spotify.com/embed/track/0uYNItWfLCmyHLr7QKQHR9?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/0uYNItWfLCmyHLr7QKQHR9" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
     </div>
 
-    <h3 class="more-head">More singles</h3>
     <div class="more-grid" id="moreGrid">
       <article class="mini-track" data-clean="clean" data-genre="altpop">
         <h3>NIGHTMARE <span style="font-size:14px;color:var(--muted);font-weight:600">ft. Nitti iiCe</span></h3>
         <div class="facts"><span class="fact">Pop / Disco</span><span class="fact clean">Clean</span><span class="fact">3:39 · 2022</span></div>
         <iframe title="Spotify player — NIGHTMARE by Joey Flats featuring Nitti iiCe" src="https://open.spotify.com/embed/track/4YLCm2VAkImUM0NldO6Ojn?utm_source=generator&theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/4YLCm2VAkImUM0NldO6Ojn" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
       <article class="mini-track" data-clean="dirty" data-genre="hiphop">
         <h3>NO PROBLEM</h3>
         <div class="facts"><span class="fact">Hip Hop / Rap</span><span class="fact dirty">Explicit</span><span class="fact">1:36 · 2025</span></div>
         <iframe title="Spotify player — NO PROBLEM by Joey Flats" src="https://open.spotify.com/embed/track/58ucxKqJcpJlqek5RhLUJU?utm_source=generator&theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/58ucxKqJcpJlqek5RhLUJU" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
       <article class="mini-track" data-clean="clean" data-genre="altpop">
         <h3>TOOK ME FOR GRANTED</h3>
         <div class="facts"><span class="fact">Alternative Indie Rock</span><span class="fact clean">Clean</span><span class="fact">2:30 · 2025</span></div>
         <iframe title="Spotify player — TOOK ME FOR GRANTED by Joey Flats" src="https://open.spotify.com/embed/track/3MtsvOP6ceqGN0t7t36hO6?utm_source=generator&theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="hiphop">
-        <h3>burn out!</h3>
-        <div class="facts"><span class="fact">Alternative Hip Hop</span><span class="fact dirty">Explicit</span><span class="fact">2:17 · 2025 · from <i>It Takes Time</i></span></div>
-        <iframe title="Spotify player — burn out! by Joey Flats" src="https://open.spotify.com/embed/track/5i8lhxd7CpLhzqX4hp6fUp?utm_source=generator&theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="clean" data-genre="other">
-        <h3>Trapped</h3>
-        <div class="facts"><span class="fact">Single</span><span class="fact clean">Clean</span><span class="fact">1:57 · 2026</span></div>
-        <iframe title="Spotify player — Trapped by Joey Flats" src="https://open.spotify.com/embed/track/3VBGIPzo0RnDmOvYBqdXhO?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="clean" data-genre="other">
-        <h3>Dreaming</h3>
-        <div class="facts"><span class="fact">Single</span><span class="fact clean">Clean</span><span class="fact">3:26 · 2026</span></div>
-        <iframe title="Spotify player — Dreaming by Joey Flats" src="https://open.spotify.com/embed/track/7tadqa5lJWXUGH94cJMc3v?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>Salary</h3>
-        <div class="facts"><span class="fact">Single</span><span class="fact dirty">Explicit</span><span class="fact">1:39 · 2026</span></div>
-        <iframe title="Spotify player — Salary by Joey Flats" src="https://open.spotify.com/embed/track/5LSoFyyj78p0gvKn9B0uGh?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/3MtsvOP6ceqGN0t7t36hO6" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
       <article class="mini-track" data-clean="clean" data-genre="other">
         <h3>All Night</h3>
         <div class="facts"><span class="fact">Single</span><span class="fact clean">Clean</span><span class="fact">3:33 · 2026</span></div>
         <iframe title="Spotify player — All Night by Joey Flats" src="https://open.spotify.com/embed/track/1Si4vBk6bE50iI0M3TUqan?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>RIVALRY</h3>
-        <div class="facts"><span class="fact">Single</span><span class="fact dirty">Explicit</span><span class="fact">1:29 · 2026</span></div>
-        <iframe title="Spotify player — RIVALRY by Joey Flats" src="https://open.spotify.com/embed/track/2iwBOlN6mQ1PgWs26yGC6G?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>prada</h3>
-        <div class="facts"><span class="fact">Single</span><span class="fact dirty">Explicit</span><span class="fact">2:51 · 2026</span></div>
-        <iframe title="Spotify player — prada by Joey Flats" src="https://open.spotify.com/embed/track/4Ts3eBuTS3CFWO9xJDl2id?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
+        <div class="listen-row"><a class="btn listen-btn" href="https://song.link/s/1Si4vBk6bE50iI0M3TUqan" target="_blank" rel="noopener">Listen on your service</a></div>
       </article>
     </div>
     <p class="no-results" id="noResults" hidden>No tracks match that filter yet.</p>
@@ -823,40 +842,15 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
         <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact dirty">Explicit</span><span class="fact">3:48</span></div>
         <iframe title="Spotify player — Overstimulated by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/79zPS48MM54BW95RrNWVsU?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
       </article>
-      <article class="mini-track" data-clean="clean" data-genre="other">
-        <h3>DANCE</h3>
-        <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact">Clean</span><span class="fact">3:04</span></div>
-        <iframe title="Spotify player — DANCE by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/4dMYjpK2HnmMHCeMAJSYjn?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
       <article class="mini-track" data-clean="dirty" data-genre="other">
         <h3>MISTA J</h3>
         <div class="facts"><span class="fact">J.O Blanco</span><span class="fact dirty">Explicit</span><span class="fact">2:45</span></div>
         <iframe title="Spotify player — MISTA J by J.O Blanco featuring Joey Flats" src="https://open.spotify.com/embed/track/5fcW0WqREAIRMz9DNS2P0f?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
       </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>Sorry Not Sorry</h3>
-        <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact dirty">Explicit</span><span class="fact">2:46</span></div>
-        <iframe title="Spotify player — Sorry Not Sorry by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/3kpDtp0i35mepnq8SNoOsr?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>Stressed</h3>
-        <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact dirty">Explicit</span><span class="fact">3:03</span></div>
-        <iframe title="Spotify player — Stressed by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/4FvPsAvZwz4aUHs44KXmeH?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
       <article class="mini-track" data-clean="clean" data-genre="other">
         <h3>WITHOUT YOU</h3>
         <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact">Clean</span><span class="fact">3:54</span></div>
         <iframe title="Spotify player — WITHOUT YOU by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/5ezfrN0MMqB8D2qYItsgZs?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>SECRET LOV3R</h3>
-        <div class="facts"><span class="fact">J.O Blanco</span><span class="fact dirty">Explicit</span><span class="fact">2:46</span></div>
-        <iframe title="Spotify player — SECRET LOV3R by J.O Blanco featuring Joey Flats" src="https://open.spotify.com/embed/track/3yL2AjptkZttyuZOn1iXNp?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
-      </article>
-      <article class="mini-track" data-clean="dirty" data-genre="other">
-        <h3>Sports Mode</h3>
-        <div class="facts"><span class="fact">Cosmic Craig</span><span class="fact dirty">Explicit</span><span class="fact">3:12</span></div>
-        <iframe title="Spotify player — Sports Mode by Cosmic Craig featuring Joey Flats" src="https://open.spotify.com/embed/track/1Mo88U0hNHwmDKEpQ6OAnv?utm_source=generator&amp;theme=0" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="border:0;border-radius:10px;width:100%;display:block;background:#000"></iframe>
       </article>
     </div>
   </div>
@@ -932,7 +926,7 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
 <section id="credits" class="alt">
   <div class="wrap">
     <div class="sec-head"><h2 class="sec-title">Credits</h2></div>
-    <p class="sec-note">The full credits profile Joey supplied — 32 credits across featured appearances, production, engineering, and executive production, for his own releases and other artists' records.</p>
+    <p class="sec-note">The full credits profile Joey supplied — 41 credits across featured appearances, production, engineering, and executive production, for his own releases and other artists' records.</p>
 
     <div class="credits-group">
       <div class="credits-group-head"><h3>Featured Artist</h3><span>18 credits</span></div>
@@ -959,11 +953,20 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
     </div>
 
     <div class="credits-group">
-      <div class="credits-group-head"><h3>Producer</h3><span>11 credits</span></div>
+      <div class="credits-group-head"><h3>Producer</h3><span>20 credits</span></div>
       <div class="credits-list">
         <div class="credit-row"><div class="credit-song">“Overstimulated” <span>— Cosmic Craig, Joey Flats · also Primary Artist</span></div><div class="credit-year">2026</div></div>
         <div class="credit-row"><div class="credit-song">“WITHOUT YOU” <span>— Cosmic Craig, Joey Flats · also Primary Artist</span></div><div class="credit-year">2025</div></div>
         <div class="credit-row"><div class="credit-song">“M'S INSIDE” <span>— Cosmic Craig</span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“NO TIME” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“blue wraith” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“burn out!” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“talkin loud” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“paid up!” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“MIRACLES” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“BADGUY” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“PAINKILLER” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
+        <div class="credit-row"><div class="credit-song">“ALL ALONE” <span>— Joey Flats · also Primary Artist · from <i>It Takes Time</i></span></div><div class="credit-year">2025</div></div>
         <div class="credit-row"><div class="credit-song">“Get Lost” <span>— Nijah</span></div><div class="credit-year">2023</div></div>
         <div class="credit-row"><div class="credit-song">“All I Need” <span>— Joey Flats · also Primary Artist</span></div><div class="credit-year">2023</div></div>
         <div class="credit-row"><div class="credit-song">“million dollar” <span>— Gūdu</span></div><div class="credit-year">2023</div></div>
@@ -1028,12 +1031,13 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
         <h3 id="gpTitle">feel</h3>
         <span class="gp-count" id="gpCount">1 / 19</span>
       </div>
-      <div class="facts" id="gpFacts"><span class="fact">123 BPM \u00b7 D minor</span><span class="fact">Instrumental \u00b7 Clean</span><span class="fact">1:18</span></div>
-      <div class="player"><iframe id="gpFrame" title="Spotify player \u2014 feel by G\u016bdu" src="https://open.spotify.com/embed/track/6QvSH0IdP3nDXVZdmAKaYY?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="facts" id="gpFacts"><span class="fact">123 BPM · D minor</span><span class="fact">Instrumental · Clean</span><span class="fact">1:18</span></div>
+      <div class="player"><iframe id="gpFrame" title="Spotify player — feel by Gūdu" src="https://open.spotify.com/embed/track/6QvSH0IdP3nDXVZdmAKaYY?utm_source=generator&theme=0" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
       <div class="gp-controls">
-        <button type="button" class="btn gp-btn" id="gpPrev" aria-label="Previous G\u016bdu track">&#8592; Prev</button>
-        <a class="btn gp-btn" href="https://open.spotify.com/artist/0KjOWB6SZDvnsvQ8xAiXLU" target="_blank" rel="noopener">G\u016bdu on Spotify</a>
-        <button type="button" class="btn gp-btn" id="gpNext" aria-label="Next G\u016bdu track">Next &#8594;</button>
+        <button type="button" class="btn gp-btn" id="gpPrev" aria-label="Previous Gūdu track">&#8592; Prev</button>
+        <a class="btn gp-btn" href="https://open.spotify.com/artist/0KjOWB6SZDvnsvQ8xAiXLU" target="_blank" rel="noopener">Gūdu on Spotify</a>
+        <a class="btn gp-btn" id="gpAll" href="https://song.link/s/6QvSH0IdP3nDXVZdmAKaYY" target="_blank" rel="noopener">All services</a>
+        <button type="button" class="btn gp-btn" id="gpNext" aria-label="Next Gūdu track">Next &#8594;</button>
       </div>
     </div>
   </div>
@@ -1207,11 +1211,11 @@ section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !impor
     targets.forEach(function(t){ t.classList.add('mv-in'); });
   }
   /* --- song-title ticker after the hero and before the footer --- */
-  var titles = ['Can\u2019t Bring Me Down','Go!','All I Need','Nightmare','Since You Left','Sleep','Wipe Out','It Takes Time','All Night','No Problem'];
+  var titles = ['Can’t Bring Me Down','Go!','All I Need','Nightmare','Since You Left','Sleep','Wipe Out','It Takes Time','All Night','No Problem'];
   function makeTicker(){
     var d = document.createElement('div'); d.className = 'ticker'; d.setAttribute('aria-hidden','true');
     var track = document.createElement('div'); track.className = 'ticker-track';
-    track.innerHTML = titles.map(function(t){ return '<span class="tick-item"><b>\u2726</b>' + t + '<b>\u2726</b></span>'; }).join('');
+    track.innerHTML = titles.map(function(t){ return '<span class="tick-item"><b>✦</b>' + t + '<b>✦</b></span>'; }).join('');
     d.appendChild(track); return d;
   }
   var hero = document.querySelector('header.hero');
@@ -1325,7 +1329,7 @@ backdrop-filter:blur(8px) saturate(170%);-webkit-backdrop-filter:blur(8px) satur
   ];
   var order=[], pos=0, lastSrc='';
   function shuffle(){order=tracks.slice();for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=order[i];order[i]=order[j];order[j]=t;}if(order.length>1&&order[0].src===lastSrc){var t2=order[0];order[0]=order[1];order[1]=t2;}pos=0;}
-  function loadCurrent(){var tr=order[pos];lastSrc=tr.src;audio.src=tr.src;btn.title='Background music: '+tr.name+' \u2014 Joey Flats';}
+  function loadCurrent(){var tr=order[pos];lastSrc=tr.src;audio.src=tr.src;btn.title='Background music: '+tr.name+' — Joey Flats';}
   function nextTrack(){pos++;if(pos>=order.length)shuffle();loadCurrent();if(!userOff&&!stoppedForSong){audio.volume=0;var p=audio.play();if(p&&p.catch)p.catch(function(){});fadeTo(0.22);started=true;}}
   shuffle();loadCurrent();
   audio.addEventListener('ended',nextTrack);
@@ -1361,35 +1365,36 @@ backdrop-filter:blur(8px) saturate(170%);-webkit-backdrop-filter:blur(8px) satur
 <script id="gudu-player-js">
 (function(){
   var tracks=[
-    {t:"feel",id:"6QvSH0IdP3nDXVZdmAKaYY",f:"123 BPM \u00b7 D minor",d:"1:18"},
-    {t:"july",id:"3RwgcMZ5q68Erv9zd7KAqN",f:"123 BPM \u00b7 D\u266f major",d:"2:25"},
-    {t:"Friday",id:"14Bz6btzI9UNh8nepIffu5",f:"72 BPM \u00b7 A major",d:"1:46"},
-    {t:"apologize",id:"3Ync5sv5AjodiZMSMBguw5",f:"144 BPM \u00b7 C minor",d:"4:06"},
-    {t:"had 2 go",id:"1hZ4Dcy6mxwy1zOigdLEc4",f:"144 BPM \u00b7 D\u266f minor",d:"1:49"},
-    {t:"dont call me",id:"5LGISG84bEXtewnLfBB5sw",f:"86 BPM \u00b7 B minor",d:"2:00"},
-    {t:"juneberry",id:"1pO7FP0IuVfHtooyuR6gr7",f:"89 BPM \u00b7 F minor",d:"1:04"},
-    {t:"million dollar",id:"5AoxPY5n3YbSAoDvb5O6Br",f:"86 BPM \u00b7 E minor",d:"1:20"},
-    {t:"midnight",id:"7IXwhBO5vbCkZiZlKQGxHg",f:"89 BPM \u00b7 D major",d:"1:14"},
-    {t:"good morning",id:"5CSzi45lTWb3kcegdUUEoV",f:"96 BPM \u00b7 B major",d:"1:00"},
-    {t:"tuesday morning",id:"1Aw3Oj0trUU3EjrdEjLL2K",f:"94 BPM \u00b7 D minor",d:"1:11"},
-    {t:"Sunday",id:"0wjsJ1zfZoB9AvQasnQxNR",f:"86 BPM \u00b7 D minor",d:"2:15"},
-    {t:"lovesick",id:"6frRFADZY2OzXUiLvTZUsa",f:"89 BPM \u00b7 C\u266f minor",d:"1:37"},
-    {t:"blacktop",id:"1H42WTKKJbqYQE5mwbCrRs",f:"89 BPM \u00b7 C\u266f major",d:"1:14"},
-    {t:"Sunshine",id:"0FDDi9PwPHnbkYi1WMgvBo",f:"99 BPM \u00b7 G\u266f minor",d:"1:26"},
-    {t:"Timeskip",id:"4MZUnmYwpGzBU07BSiI7KB",f:"112 BPM \u00b7 G\u266f major",d:"2:19"},
-    {t:"wormhole",id:"6LxLpva7Jh1tkFus3tLbeY",f:"92 BPM \u00b7 C\u266f major",d:"1:23"},
-    {t:"seagulls",id:"6aJI06vTyapQUUj7azlH85",f:"89 BPM \u00b7 C\u266f minor",d:"1:47"},
-    {t:"recess",id:"5nlGlKdfuBItJgqIgaA9gi",f:"129 BPM \u00b7 F\u266f major",d:"1:25"}
+    {t:"feel",id:"6QvSH0IdP3nDXVZdmAKaYY",f:"123 BPM · D minor",d:"1:18"},
+    {t:"july",id:"3RwgcMZ5q68Erv9zd7KAqN",f:"123 BPM · D♯ major",d:"2:25"},
+    {t:"Friday",id:"14Bz6btzI9UNh8nepIffu5",f:"72 BPM · A major",d:"1:46"},
+    {t:"apologize",id:"3Ync5sv5AjodiZMSMBguw5",f:"144 BPM · C minor",d:"4:06"},
+    {t:"had 2 go",id:"1hZ4Dcy6mxwy1zOigdLEc4",f:"144 BPM · D♯ minor",d:"1:49"},
+    {t:"dont call me",id:"5LGISG84bEXtewnLfBB5sw",f:"86 BPM · B minor",d:"2:00"},
+    {t:"juneberry",id:"1pO7FP0IuVfHtooyuR6gr7",f:"89 BPM · F minor",d:"1:04"},
+    {t:"million dollar",id:"5AoxPY5n3YbSAoDvb5O6Br",f:"86 BPM · E minor",d:"1:20"},
+    {t:"midnight",id:"7IXwhBO5vbCkZiZlKQGxHg",f:"89 BPM · D major",d:"1:14"},
+    {t:"good morning",id:"5CSzi45lTWb3kcegdUUEoV",f:"96 BPM · B major",d:"1:00"},
+    {t:"tuesday morning",id:"1Aw3Oj0trUU3EjrdEjLL2K",f:"94 BPM · D minor",d:"1:11"},
+    {t:"Sunday",id:"0wjsJ1zfZoB9AvQasnQxNR",f:"86 BPM · D minor",d:"2:15"},
+    {t:"lovesick",id:"6frRFADZY2OzXUiLvTZUsa",f:"89 BPM · C♯ minor",d:"1:37"},
+    {t:"blacktop",id:"1H42WTKKJbqYQE5mwbCrRs",f:"89 BPM · C♯ major",d:"1:14"},
+    {t:"Sunshine",id:"0FDDi9PwPHnbkYi1WMgvBo",f:"99 BPM · G♯ minor",d:"1:26"},
+    {t:"Timeskip",id:"4MZUnmYwpGzBU07BSiI7KB",f:"112 BPM · G♯ major",d:"2:19"},
+    {t:"wormhole",id:"6LxLpva7Jh1tkFus3tLbeY",f:"92 BPM · C♯ major",d:"1:23"},
+    {t:"seagulls",id:"6aJI06vTyapQUUj7azlH85",f:"89 BPM · C♯ minor",d:"1:47"},
+    {t:"recess",id:"5nlGlKdfuBItJgqIgaA9gi",f:"129 BPM · F♯ major",d:"1:25"}
   ];
-  var i=0,frame=document.getElementById('gpFrame'),title=document.getElementById('gpTitle'),count=document.getElementById('gpCount'),facts=document.getElementById('gpFacts');
+  var i=0,frame=document.getElementById('gpFrame'),title=document.getElementById('gpTitle'),count=document.getElementById('gpCount'),facts=document.getElementById('gpFacts'),all=document.getElementById('gpAll');
   if(!frame)return;
   function show(n){
     i=(n+tracks.length)%tracks.length;var tr=tracks[i];
     frame.src='https://open.spotify.com/embed/track/'+tr.id+'?utm_source=generator&theme=0';
-    frame.title='Spotify player \u2014 '+tr.t+' by G\u016bdu';
+    frame.title='Spotify player — '+tr.t+' by Gūdu';
     title.textContent=tr.t;
     count.textContent=(i+1)+' / '+tracks.length;
-    facts.innerHTML='<span class="fact">'+tr.f+'</span><span class="fact">Instrumental \u00b7 Clean</span><span class="fact">'+tr.d+'</span>';
+    if(all){all.href='https://song.link/s/'+tr.id;}
+    facts.innerHTML='<span class="fact">'+tr.f+'</span><span class="fact">Instrumental · Clean</span><span class="fact">'+tr.d+'</span>';
   }
   document.getElementById('gpPrev').addEventListener('click',function(){show(i-1);});
   document.getElementById('gpNext').addEventListener('click',function(){show(i+1);});
