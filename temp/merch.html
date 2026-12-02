@@ -1,0 +1,968 @@
+<!doctype html>
+<!-- © 2026 Joey Flats (Joseph Fusco) — joeyflats.online. Site design, artwork, music, images and text are the property of Joey Flats. All rights reserved. Do not copy or reproduce without permission. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Joey Flats — alternative / hip hop artist from Staten Island, New York. Music, story, placements, Gūdu lofi, and contact for booking, press and sync." />
+<link rel="icon" href="data:," />
+<title>Merch — Joey Flats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syncopate:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0c0614; --bg2:#000000; --surface:#1a0f2e; --surface2:#1b1e27;
+    --ink:#f2ecff; --muted:#b7a6d9; --faint:#9a83c7;
+    --line:#37235c; --accent:#b26bff; --accent-ink:#ffffff;
+    --warm:#ff4dd8; --chip:#241543;
+    --shadow:0 18px 50px rgba(0,0,0,.45);
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#14092b; --bg2:#000000; --surface:#1e1138; --surface2:#fbfaf7;
+      --ink:#f2ecff; --muted:#c0aee6; --faint:#8f7bb5;
+      --line:#3d2568; --accent:#a855f7; --accent-ink:#ffffff;
+      --warm:#e879f9; --chip:#2a1a4d;
+      --shadow:0 18px 44px rgba(23,25,31,.12);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Rajdhani",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:var(--accent)}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2rem}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .display{font-family:"Orbitron","Rajdhani",sans-serif;font-weight:400;letter-spacing:.015em;line-height:.95;text-transform:uppercase}
+
+  /* ---------- nav ---------- */
+  nav.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+  nav.site .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+  nav.site .wrap::-webkit-scrollbar{display:none}
+  nav.site a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:10px 12px;white-space:nowrap;border-radius:6px;min-height:40px;display:inline-flex;align-items:center}
+  nav.site a:hover{color:var(--accent)}
+  nav.site a.cta{background:var(--accent);color:var(--accent-ink);margin-left:auto}
+  nav.site a.cta:hover{color:var(--accent-ink);opacity:.9}
+
+  /* ---------- hero ---------- */
+  header.hero{background:var(--bg2);border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:56px 0 64px}
+  .hero-kicker{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+  h1.hero-name{font-size:clamp(76px,11vw,148px);margin:0}
+  h1.hero-name span{color:var(--accent)}
+  .hero-line{font-size:clamp(19px,2.4vw,24px);line-height:1.45;font-weight:500;max-width:34ch;margin:18px 0 8px}
+  .hero-sub{color:var(--muted);margin:0 0 28px;max-width:52ch}
+  .btn-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn:hover{transform:translateY(-1px)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;color:var(--muted);font-size:14px;font-weight:600}
+  .hero-meta b{color:var(--ink)}
+  .hero-photo{position:relative}
+  .hero-photo img{width:100%;aspect-ratio:1/1.02;object-fit:cover;border-radius:10px;box-shadow:var(--shadow)}
+  .hero-photo figcaption{margin-top:10px;font-size:13px;color:var(--faint)}
+
+  /* ---------- sections ---------- */
+  section{padding:72px 0}
+  section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:8px}
+  h2.sec-title{font-family:"Orbitron","Rajdhani",sans-serif;font-weight:400;font-size:clamp(40px,5.5vw,58px);letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1}
+  .sec-note{color:var(--muted);max-width:62ch;margin:10px 0 34px}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 40px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px}
+  .stat .num{font-family:"Syncopate","Orbitron",sans-serif;font-size:38px;line-height:1;letter-spacing:.02em}
+  .stat .lbl{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.45}
+
+  /* ---------- tracks ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+  .chip-btn{appearance:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 18px;min-height:44px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .chip-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .track-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .track{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;grid-template-columns:104px 1fr;gap:18px}
+  .track img{width:104px;height:104px;border-radius:8px;object-fit:cover}
+  .track h3{margin:0;font-size:21px;line-height:1.2}
+  .track h3 .feat{font-size:14px;color:var(--muted);font-weight:600}
+  .track .facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+  .fact{font-size:12px;font-weight:700;letter-spacing:.03em;padding:4px 9px;border-radius:999px;background:var(--chip);color:var(--muted);text-transform:uppercase}
+  .fact.clean{color:#3ecf6f}
+  @media (prefers-color-scheme: light){.fact.clean{color:#177245}}
+  .fact.dirty{color:var(--warm)}
+  .track p{margin:6px 0 0;color:var(--muted);font-size:14.5px;line-height:1.55}
+  .track .player{grid-column:1/-1}
+  .track iframe,.gudu-track iframe{border:0;border-radius:10px;width:100%;display:block;background:#000}
+  .track[hidden]{display:none}
+  .more-head{margin:44px 0 18px;font-family:"Syncopate","Orbitron",sans-serif;font-size:32px;letter-spacing:.02em;text-transform:uppercase;font-weight:400}
+  .more-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .mini-track{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .mini-track h3{margin:0;font-size:19px}
+  .mini-track .facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+  .mini-track[hidden]{display:none}
+  .no-results{color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center}
+
+  /* ---------- story ---------- */
+  .story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+  .bio p{margin:0 0 18px;font-size:18px;line-height:1.7}
+  .bio p:first-child{font-size:21px;font-weight:600;line-height:1.55}
+  .story-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .story-photos img{width:100%;height:100%;aspect-ratio:.86;object-fit:cover;border-radius:10px}
+  .cbmd{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:30px}
+  .cbmd h3{font-family:"Syncopate","Orbitron",sans-serif;font-weight:400;font-size:34px;letter-spacing:.02em;text-transform:uppercase;margin:0 0 6px}
+  .cbmd .songline{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
+  .cbmd p{margin:0 0 14px;color:var(--ink);max-width:75ch}
+  .cbmd p.dim{color:var(--muted)}
+
+  /* ---------- placements ---------- */
+  .place-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .place{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .place .when{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+  .place h3{margin:0 0 8px;font-size:20px;line-height:1.3}
+  .place p{margin:0;color:var(--muted);font-size:15px}
+
+  /* ---------- credits ---------- */
+  .credits-group{margin-bottom:34px}
+  .credits-group:last-child{margin-bottom:0}
+  .credits-group-head{display:flex;align-items:baseline;gap:14px;margin:0 0 14px;flex-wrap:wrap}
+  .credits-group-head h3{font-family:"Syncopate","Orbitron",sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1}
+  .credits-group-head span{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  .credits-list{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+  .credit-row{display:grid;grid-template-columns:1fr auto;gap:8px 22px;align-items:baseline;padding:16px 24px;border-bottom:1px solid var(--line)}
+  .credit-row:last-child{border-bottom:0}
+  .credit-role{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .credit-song{font-size:18px;font-weight:700;line-height:1.35}
+  .credit-song span{color:var(--muted);font-weight:600}
+  .credit-year{font-family:"Syncopate","Orbitron",sans-serif;font-size:24px;letter-spacing:.04em;color:var(--muted)}
+  @media (max-width:640px){.credit-row{grid-template-columns:1fr auto}.credit-role{grid-column:1/-1}}
+
+  /* ---------- videos ---------- */
+  .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .video-card{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);text-decoration:none;color:#fff;display:block}
+  .video-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+  .video-card:hover img{transform:scale(1.03)}
+  .video-card .veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,6,10,.88) 0%,rgba(5,6,10,.15) 55%,rgba(5,6,10,0) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+  .video-card .play{width:52px;height:52px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:12px;padding-left:3px}
+  .video-card h3{margin:0;font-size:22px}
+  .video-card p{margin:4px 0 0;color:#cfd3dc;font-size:14.5px}
+
+  /* ---------- gudu ---------- */
+  section.gudu{background:#0d0616;border-top:1px solid #1e1033;border-bottom:1px solid #1e1033;color:#e9e2f5}
+  @media (prefers-color-scheme: light){section.gudu{background:#1c0f30;color:#e9e2f5}}
+  section.gudu .sec-note{color:#8f7bb5}
+  .gudu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .gudu-track{background:#150a24;border:1px solid #241239;border-radius:12px;padding:16px}
+  .gudu-track img{width:100%;aspect-ratio:1;border-radius:8px;object-fit:cover;margin-bottom:14px}
+  .gudu-track h3{margin:0;font-size:20px}
+  .gudu-track .facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+  .gudu-track .fact{background:#200f38;color:#8f7bb5}
+  .catalog{margin-top:30px}
+  .catalog h3{font-family:"Syncopate","Orbitron",sans-serif;font-weight:400;font-size:28px;letter-spacing:.02em;text-transform:uppercase;margin:0 0 14px}
+  .catalog-links{display:flex;flex-wrap:wrap;gap:8px}
+  .catalog-links a{background:#200f38;border:1px solid #2c1650;color:#e9e2f5;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+  .catalog-links a:hover{border-color:var(--accent);color:#fff;background:#2a1450;box-shadow:0 0 16px rgba(178,107,255,.6);text-shadow:0 0 8px rgba(178,107,255,.8)}
+
+  /* ---------- store / contact ---------- */
+  .store-grid{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .store-grid img{width:220px;height:220px;border-radius:10px;object-fit:cover}
+  .price{font-family:"Syncopate","Orbitron",sans-serif;font-size:44px;line-height:1}
+  .price small{font-size:19px;color:var(--muted);letter-spacing:.03em}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+  .contact-grid p{color:var(--muted);max-width:55ch}
+  .contact-grid p b{color:var(--ink)}
+  .socials{display:grid;gap:10px}
+  .socials a{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;min-height:52px;color:var(--ink);text-decoration:none;font-weight:700}
+  .socials a span{color:var(--muted);font-weight:600;font-size:14.5px}
+  .socials a:hover{border-color:var(--accent)}
+  .copied{font-size:14px;color:#3ecf6f;font-weight:700;min-height:22px;margin-top:8px}
+  @media (prefers-color-scheme: light){.copied{color:#177245}}
+
+  footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--faint);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+
+  @media (max-width:640px){
+    nav.site .wrap{flex-wrap:wrap;overflow-x:visible}
+    nav.site a.cta{margin-left:0}
+  }
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;padding:36px 0 48px;gap:30px}
+    .hero-photo{max-width:520px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .track-grid,.more-grid,.video-grid{grid-template-columns:1fr}
+    .story-grid,.contact-grid{grid-template-columns:1fr}
+    .place-grid{grid-template-columns:1fr}
+    .gudu-grid{grid-template-columns:1fr}
+    .store-grid{grid-template-columns:1fr}
+    .store-grid img{width:100%;height:auto;aspect-ratio:1}
+    section{padding:54px 0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .video-card img{transition:none}
+    .btn:hover{transform:none}
+  }
+</style>
+<link rel="stylesheet" href="./site-redesign.css" />
+
+<style id="marquee-glow">
+@property --mqa { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+.btn, .cta, .chip-btn, .catalogue-cta {
+  position: relative;
+  box-shadow: 0 0 10px rgba(178,107,255,.55), 0 0 26px rgba(178,107,255,.35), 0 0 46px rgba(255,77,216,.22);
+  animation: mqPulse 2.4s ease-in-out infinite;
+}
+.btn::before, .cta::before, .chip-btn::before, .catalogue-cta::before {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 2px;
+  background: conic-gradient(from var(--mqa), transparent 0deg, transparent 235deg, #e9d5ff 295deg, #ff4dd8 330deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: mqSpin 2.8s linear infinite; pointer-events: none;
+}
+@keyframes mqSpin { to { --mqa: 360deg; } }
+@keyframes mqPulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(178,107,255,.45), 0 0 20px rgba(178,107,255,.28), 0 0 36px rgba(255,77,216,.16); }
+  50% { box-shadow: 0 0 14px rgba(178,107,255,.75), 0 0 34px rgba(178,107,255,.5), 0 0 60px rgba(255,77,216,.35); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn, .cta, .chip-btn, .catalogue-cta, .btn::before, .cta::before, .chip-btn::before, .catalogue-cta::before { animation: none; }
+}
+</style>
+
+<style id="hero-slideshow">
+.hero-slides{position:relative;width:94%;margin:0 auto;aspect-ratio:1/1.02;border-radius:10px;overflow:hidden;box-shadow:var(--shadow);background:#000}
+.hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;animation:heroCycle 24s linear infinite}
+.hero-slides img:nth-child(1){animation-delay:-1.4s}
+.hero-slides img:nth-child(2){animation-delay:4.6s}
+.hero-slides img:nth-child(3){animation-delay:10.6s}
+.hero-slides img:nth-child(4){animation-delay:16.6s}
+@keyframes heroCycle{0%{opacity:0}5%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.hero-slides img{animation:none}.hero-slides img:nth-child(1){opacity:1}}
+</style>
+
+
+<style id="site-logo">
+.hero-name-row{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.hero-logo{height:clamp(76px,10vw,148px);width:auto}
+.foot-logo{text-align:center;padding:28px 0 8px}
+.foot-logo img{height:88px;width:auto;opacity:.95}
+</style>
+
+<style id="link-contrast">
+section a:not(.btn):not(.cta):not(.chip-btn):not(.catalogue-cta),footer a:not(.btn):not(.cta):not(.chip-btn){color:#fff}
+</style>
+
+<style id="synthwave-reskin">
+/* === SYNTHWAVE / SCI-FI 90s RESKIN v2 (preview) === */
+body{font-size:1.06rem;letter-spacing:.012em}
+.display,h1.hero-name,h2.sec-title,.stat .num{font-family:"Syncopate","Orbitron",sans-serif}
+.wrap{max-width:1440px}
+section{padding-top:clamp(2.4rem,4.5vw,3.4rem);padding-bottom:clamp(2.4rem,4.5vw,3.4rem)}
+.hero-grid{padding:38px 0 44px}
+h1.hero-name{font-weight:900;font-size:clamp(62px,8.6vw,122px);letter-spacing:.06em;line-height:1.02;
+  background:linear-gradient(180deg,#a5f3fc 0%,#f0abfc 38%,#e879f9 52%,#7dd3fc 74%,#f0f9ff 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 0 14px rgba(217,70,239,.45)) drop-shadow(0 2px 26px rgba(34,211,238,.25))}
+h1.hero-name span{-webkit-text-fill-color:transparent;color:transparent}
+.hero-kicker{letter-spacing:.42em;font-weight:600}
+header.hero{background-image:
+  linear-gradient(rgba(34,211,238,.06) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(217,70,239,.06) 1px,transparent 1px);
+  background-size:44px 44px}
+h2.sec-title{font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  text-shadow:0 0 12px rgba(217,70,239,.45),0 0 34px rgba(34,211,238,.22)}
+.sec-head{border-bottom:1px solid rgba(217,70,239,.35);
+  box-shadow:0 1px 0 rgba(34,211,238,.18);padding-bottom:.65rem}
+.more-grid{grid-template-columns:repeat(3,1fr)}
+.place-grid{grid-template-columns:repeat(4,1fr)}
+.track,.mini-track,.place,.stat,.video-card{border:1px solid rgba(168,85,247,.38);
+  background:linear-gradient(160deg,rgba(88,28,135,.20),rgba(8,8,18,.35));
+  box-shadow:0 0 0 rgba(217,70,239,0);transition:box-shadow .25s ease,border-color .25s ease}
+.track:hover,.mini-track:hover,.place:hover,.video-card:hover{border-color:rgba(34,211,238,.65);
+  box-shadow:0 0 22px rgba(217,70,239,.28),0 0 44px rgba(34,211,238,.12)}
+.track h3,.mini-track h3{font-family:"Syncopate","Orbitron",sans-serif;letter-spacing:.05em}
+.btn{clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  font-family:"Syncopate","Orbitron",sans-serif;letter-spacing:.12em}
+.chip-btn{font-family:"Syncopate","Orbitron",sans-serif;letter-spacing:.1em}
+nav.site a{font-family:"Syncopate","Orbitron",sans-serif;letter-spacing:.14em}
+@media (max-width:960px){
+  .more-grid,.place-grid{grid-template-columns:1fr}
+  section{padding-top:2.2rem;padding-bottom:2.2rem}
+}
+</style>
+
+<style id="layout-cinema">
+/* === LAYOUT CONCEPT C: CINEMATIC BANDS === */
+.wrap{max-width:1560px}
+header.hero{position:relative;overflow:hidden;border-bottom:2px solid rgba(217,70,239,.5)}
+.hero-grid{grid-template-columns:1fr;min-height:88vh;align-items:center;position:relative;z-index:2;
+  padding:70px 0}
+.hero-grid>div{max-width:880px}
+h1.hero-name{font-size:clamp(72px,10.5vw,158px)}
+.hero-line{font-size:clamp(19px,2vw,24px)}
+figure.hero-photo{position:absolute;inset:0;margin:0;opacity:.5;z-index:1}
+.hero-slides{position:absolute;inset:0}
+.hero-slides img{width:100%;height:100%;object-fit:cover}
+figure.hero-photo figcaption{display:none}
+section{padding-top:clamp(3.6rem,7vw,5.6rem);padding-bottom:clamp(3.6rem,7vw,5.6rem)}
+h2.sec-title{font-size:clamp(50px,6.4vw,80px)}
+section.alt .story-grid{grid-template-columns:.95fr 1.05fr}
+section.alt .story-grid>*:first-child{order:2}
+section.alt .story-grid>*:last-child{order:1}
+.track{padding:26px}
+.mini-track{padding:22px 24px}
+@media (max-width:960px){
+  .hero-grid{min-height:74vh}
+  section.alt .story-grid>*:first-child{order:0}
+  section.alt .story-grid>*:last-child{order:0}
+}
+</style>
+
+<style id="layout-cinema-full">
+/* === CINEMA FULL: bands + chapters + gradient buttons === */
+/* gradient buttons — no flat color anywhere */
+.btn{background-image:linear-gradient(135deg,rgba(124,58,237,.85),rgba(14,116,233,.65));
+  border:1px solid rgba(217,70,239,.55);color:#fff}
+.btn.primary{background-image:linear-gradient(135deg,#7c3aed 0%,#d946ef 52%,#0284c7 115%);
+  border-color:rgba(240,171,252,.8)}
+.btn:hover{filter:brightness(1.18)}
+nav.site a.cta{background-image:linear-gradient(135deg,#7c3aed,#d946ef);color:#fff;border-color:transparent}
+.chip-btn{background-image:linear-gradient(160deg,rgba(124,58,237,.25),rgba(14,116,233,.15))}
+.chip-btn[aria-pressed="true"]{background-image:linear-gradient(135deg,#7c3aed,#d946ef);color:#fff}
+/* every section is a band: alternating washes + a hairline of light between scenes */
+main>section{position:relative;border-top:1px solid rgba(217,70,239,.28)}
+main>section:nth-child(even){background-image:linear-gradient(180deg,rgba(88,28,135,.16),rgba(8,8,18,0) 70%)}
+main>section:nth-child(odd){background-image:linear-gradient(180deg,rgba(2,132,199,.07),rgba(8,8,18,0) 70%)}
+/* alternating title alignment — the film-strip flip, all the way down */
+main>section:nth-child(even) .sec-head{flex-direction:row-reverse}
+main>section:nth-child(even) .sec-head .sec-note{text-align:right}
+/* chapter markers — the scroll reads as a story */
+.sec-head{margin-top:1.5rem;position:relative}
+.sec-head::before{position:absolute;top:-1.55rem;left:0;font-family:"Syncopate","Orbitron",sans-serif;
+  font-size:11.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:#22d3ee;
+  text-shadow:0 0 10px rgba(34,211,238,.6)}
+main>section:nth-child(even) .sec-head::before{left:auto;right:0}
+#music .sec-head::before{content:"Chapter 01 — The Sound"}
+#featured .sec-head::before{content:"Chapter 02 — The Spotlight"}
+#story .sec-head::before{content:"Chapter 03 — The Story"}
+#placements .sec-head::before{content:"Chapter 04 — The Reach"}
+#credits .sec-head::before{content:"Chapter 05 — The Credits"}
+#videos .sec-head::before{content:"Chapter 06 — The Visuals"}
+#gudu .sec-head::before{content:"Chapter 07 — The Other Side"}
+#store .sec-head::before{content:"Chapter 08 — The Store"}
+#contact .sec-head::before{content:"Chapter 09 — Connect"}
+/* story band goes photo-forward */
+.story-grid{align-items:stretch}
+.story-photos img{height:100%;object-fit:cover;border-radius:16px;
+  border:1px solid rgba(168,85,247,.4)}
+/* calmer cards — glow only on touch, so the page never shouts */
+.track,.mini-track,.place,.stat,.video-card{box-shadow:none}
+footer{border-top:1px solid rgba(217,70,239,.4);
+  background-image:linear-gradient(180deg,rgba(88,28,135,.18),rgba(8,8,18,0))}
+@media (max-width:960px){
+  main>section:nth-child(even) .sec-head{flex-direction:column}
+  main>section:nth-child(even) .sec-head .sec-note{text-align:left}
+  main>section:nth-child(even) .sec-head::before{left:0;right:auto}
+}
+</style>
+
+<style id="motion-css">
+/* === MOTION PACK === */
+.mv .sec-head,.mv .track,.mv .mini-track,.mv .place,.mv .stat,.mv .video-card,
+.mv .cbmd,.mv .gudu-track,.mv .credits-group,.mv .store-grid,.mv .contact-grid{
+  opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.mv .sec-head{transform:translateY(10px)}
+.mv .mv-in{opacity:1 !important;transform:none !important}
+.mv h2.sec-title{transition:letter-spacing .9s ease,opacity .7s ease}
+.ticker{overflow:hidden;border-top:1px solid rgba(217,70,239,.45);
+  border-bottom:1px solid rgba(217,70,239,.45);
+  background:linear-gradient(90deg,rgba(124,58,237,.22),rgba(217,70,239,.12),rgba(2,132,199,.22));
+  padding:12px 0;white-space:nowrap}
+.ticker-track{display:inline-flex;gap:0;animation:tickmove 30s linear infinite;will-change:transform}
+.ticker span{font-family:"Syncopate","Orbitron",sans-serif;font-size:14px;font-weight:700;
+  letter-spacing:.3em;text-transform:uppercase;color:#f0abfc;padding:0 18px;
+  text-shadow:0 0 12px rgba(217,70,239,.55)}
+.ticker b{color:#22d3ee;font-weight:400}
+@keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+h1.hero-name{background-size:100% 220%;animation:chromeshift 7s ease-in-out infinite alternate}
+@keyframes chromeshift{from{background-position:50% 0%}to{background-position:50% 100%}}
+.credits-list{max-height:430px;overflow-y:auto;scrollbar-width:none}
+.credits-list::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){
+  .ticker-track,h1.hero-name{animation:none !important}
+  .mv .sec-head,.mv .track,.mv .mini-track,.mv .place,.mv .stat,.mv .video-card,
+  .mv .cbmd,.mv .gudu-track,.mv .credits-group,.mv .store-grid,.mv .contact-grid{
+    opacity:1;transform:none;transition:none}
+}
+</style>
+
+<style id="deep-black">
+/* === DEEP BLACK THROUGHOUT === */
+:root{--bg:#020207;--bg2:#000000;--surface:#0a0616;--surface2:#0c0c18;--line:#2a1b47}
+html{background:#000}
+body{background:#020207}
+main>section:nth-child(even){background-image:linear-gradient(180deg,rgba(88,28,135,.08),rgba(0,0,0,0) 70%)}
+main>section:nth-child(odd){background-image:linear-gradient(180deg,rgba(2,132,199,.04),rgba(0,0,0,0) 70%)}
+.track,.mini-track,.place,.stat,.video-card{background:linear-gradient(160deg,rgba(46,16,80,.32),rgba(3,3,10,.6))}
+footer{background-image:linear-gradient(180deg,rgba(88,28,135,.1),rgba(0,0,0,0))}
+</style>
+
+<style id="music-motion">
+/* === MUSIC + FEATURES MOTION, HOLOGRAM BUTTONS === */
+/* buttons become projected holograms: translucent gradient, glassy, scanlines */
+.btn{background-image:linear-gradient(135deg,rgba(124,58,237,.38),rgba(217,70,239,.22) 55%,rgba(2,132,199,.30));
+  background-color:rgba(10,6,24,.25);backdrop-filter:blur(3px) saturate(150%);
+  -webkit-backdrop-filter:blur(3px) saturate(150%);
+  border:1px solid rgba(190,120,255,.65);color:#fff;position:relative;overflow:hidden;
+  box-shadow:inset 0 0 18px rgba(147,51,234,.28),0 0 14px rgba(147,51,234,.18);
+  text-shadow:0 0 8px rgba(190,120,255,.65)}
+.btn.primary{background-image:linear-gradient(135deg,rgba(124,58,237,.55),rgba(217,70,239,.38) 52%,rgba(2,132,199,.45));
+  border-color:rgba(240,171,252,.85)}
+.btn::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.055) 0 1px,transparent 1px 3px)}
+.btn:hover{filter:none;box-shadow:inset 0 0 22px rgba(147,51,234,.45),0 0 26px rgba(217,70,239,.35);
+  border-color:rgba(240,171,252,.95)}
+nav.site a.cta{background-image:linear-gradient(135deg,rgba(124,58,237,.5),rgba(217,70,239,.35));
+  backdrop-filter:blur(3px) saturate(150%);border:1px solid rgba(190,120,255,.6)}
+.chip-btn[aria-pressed="true"]{background-image:linear-gradient(135deg,rgba(124,58,237,.5),rgba(217,70,239,.35))}
+/* music + featured bands breathe: their washes slowly pan */
+#music,#featured{background-size:100% 220%;animation:bandpan 16s ease-in-out infinite alternate}
+@keyframes bandpan{from{background-position:50% 0%}to{background-position:50% 100%}}
+/* cover art breathes with a soft neon pulse */
+.track img{animation:artpulse 5.5s ease-in-out infinite alternate}
+@keyframes artpulse{from{box-shadow:0 0 6px rgba(217,70,239,.25)}to{box-shadow:0 0 20px rgba(34,211,238,.45)}}
+.track:nth-child(2n) img{animation-delay:1.4s}
+.track:nth-child(3n) img{animation-delay:2.6s}
+/* little equalizer bars dancing next to every track title */
+.track h3::after,.mini-track h3::after{content:"";display:inline-block;width:16px;height:11px;
+  margin-left:10px;vertical-align:baseline;
+  background:repeating-linear-gradient(90deg,#e879f9 0 3px,transparent 3px 6px);
+  transform-origin:bottom;animation:eqbounce 1.1s ease-in-out infinite alternate;opacity:.85}
+.mini-track h3::after{animation-duration:1.35s}
+@keyframes eqbounce{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+/* featured spotlight gets a slow cinematic zoom + pulsing halo */
+#featured .cbmd{animation:halo 6s ease-in-out infinite alternate}
+@keyframes halo{from{box-shadow:0 0 12px rgba(217,70,239,.18)}to{box-shadow:0 0 34px rgba(217,70,239,.38)}}
+#featured img{animation:slowzoom 18s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.05)}}
+@media (prefers-reduced-motion: reduce){
+  #music,#featured,.track img,.track h3::after,.mini-track h3::after,#featured .cbmd,#featured img{animation:none !important}
+}
+</style>
+
+<style id="flush-hero">
+/* === HERO FULL-BLEED + LOGO TO TOP === */
+.hero-grid{position:static}
+figure.hero-photo{position:absolute;inset:0;width:100%;max-width:none;height:100%;z-index:0}
+.hero-slides{position:absolute;inset:0;width:100%;height:100%;margin:0;aspect-ratio:auto;
+  border-radius:0;box-shadow:none}
+.hero-slides img{object-fit:cover;border-radius:0;box-shadow:none}
+header.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,rgba(2,2,7,.74),rgba(2,2,7,.28) 55%,rgba(2,2,7,.06))}
+.hero-grid>div{position:relative;z-index:2}
+nav.site .hero-logo{height:36px;width:auto;margin-right:16px;align-self:center;flex:none}
+@media (max-width:960px){ nav.site .hero-logo{height:30px;margin-right:10px} }
+</style>
+
+<style id="glass-buttons">
+/* === GLASS SCREEN BUTTONS === */
+.btn{background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 46%),
+  linear-gradient(135deg,rgba(124,58,237,.17),rgba(217,70,239,.10) 55%,rgba(2,132,199,.14));
+  background-color:rgba(255,255,255,.03);
+  backdrop-filter:blur(7px) saturate(160%);-webkit-backdrop-filter:blur(7px) saturate(160%);
+  border:1px solid rgba(200,150,255,.5);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 14px rgba(147,51,234,.14),0 0 10px rgba(147,51,234,.10)}
+.btn.primary{background-image:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,0) 46%),
+  linear-gradient(135deg,rgba(124,58,237,.30),rgba(217,70,239,.19) 52%,rgba(2,132,199,.24));
+  border-color:rgba(240,171,252,.7)}
+.btn::after{background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px)}
+.btn:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 18px rgba(147,51,234,.25),0 0 20px rgba(217,70,239,.28);
+  border-color:rgba(240,171,252,.85)}
+nav.site a.cta{background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 46%),
+  linear-gradient(135deg,rgba(124,58,237,.26),rgba(217,70,239,.16));
+  backdrop-filter:blur(7px) saturate(160%);border:1px solid rgba(200,150,255,.5)}
+.chip-btn[aria-pressed="true"]{background-image:linear-gradient(135deg,rgba(124,58,237,.26),rgba(217,70,239,.16));
+  backdrop-filter:blur(6px) saturate(150%)}
+</style>
+
+<style id="glass-cta-fix">
+/* the big Contact button: kill the solid purple base under the glass */
+nav.site a.cta{background-color:rgba(255,255,255,.03);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 14px rgba(147,51,234,.16),0 0 10px rgba(147,51,234,.12);
+  text-shadow:0 0 8px rgba(190,120,255,.6)}
+nav.site a.cta:hover{opacity:1;border-color:rgba(240,171,252,.9);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 18px rgba(147,51,234,.28),0 0 20px rgba(217,70,239,.3)}
+</style>
+
+<style id="dense-tracks">
+/* === DENSE TRACK GRID: smaller cards, four across === */
+.track-grid{grid-template-columns:repeat(4,1fr);gap:12px}
+.more-grid{grid-template-columns:repeat(4,1fr);gap:12px}
+.track,.mini-track{padding:12px}
+.track h3{font-size:17px;margin:8px 0 4px}
+.mini-track h3{font-size:15px;margin:6px 0 3px}
+.track p,.mini-track p{font-size:13.5px;line-height:1.45}
+.track .facts,.mini-track .facts{gap:5px;margin:6px 0}
+.fact{font-size:11px;padding:2px 7px}
+.track iframe,.mini-track iframe{height:80px;margin-top:8px}
+.track .btn,.mini-track .btn{min-height:38px;padding:8px 14px;font-size:13.5px}
+@media (max-width:1100px){ .track-grid,.more-grid{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:960px){ .track-grid,.more-grid{grid-template-columns:repeat(2,1fr)} }
+</style>
+
+<style id="tracks-like-singles">
+/* === TOP FIVE MATCH THE SINGLES: no big art block, no write-up === */
+.track img{display:none}
+.track p{display:none}
+.track h3{margin-top:0}
+</style>
+
+<style id="social-icons">
+.social-icons{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.soc-btn{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 46%),
+  linear-gradient(135deg,rgba(124,58,237,.20),rgba(217,70,239,.12) 55%,rgba(2,132,199,.16));
+  background-color:rgba(255,255,255,.03);
+  backdrop-filter:blur(7px) saturate(160%);-webkit-backdrop-filter:blur(7px) saturate(160%);
+  border:1px solid rgba(200,150,255,.5);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 12px rgba(147,51,234,.14),0 0 10px rgba(147,51,234,.10);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.soc-btn:hover{transform:translateY(-2px);border-color:rgba(240,171,252,.9);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 16px rgba(147,51,234,.28),0 0 20px rgba(217,70,239,.35)}
+</style>
+
+<style id="holo-ui">
+/* === HOLO PANEL BUTTONS: translucent cyan glass, luminous edges === */
+.btn,.soc-btn,nav.site a.cta,.chip-btn[aria-pressed="true"]{
+  background-image:linear-gradient(180deg,rgba(165,243,252,.20),rgba(165,243,252,0) 46%),
+  linear-gradient(135deg,rgba(34,211,238,.22),rgba(45,212,191,.13) 55%,rgba(124,58,237,.13));
+  background-color:rgba(180,240,255,.04);
+  border:1px solid rgba(103,232,249,.65);
+  box-shadow:inset 0 1px 0 rgba(207,250,254,.35),inset 0 0 16px rgba(34,211,238,.16),0 0 14px rgba(34,211,238,.14);
+  backdrop-filter:blur(8px) saturate(170%);-webkit-backdrop-filter:blur(8px) saturate(170%)}
+.btn{text-shadow:0 0 8px rgba(103,232,249,.55)}
+.btn.primary{background-image:linear-gradient(180deg,rgba(165,243,252,.26),rgba(165,243,252,0) 46%),
+  linear-gradient(135deg,rgba(34,211,238,.34),rgba(45,212,191,.20) 52%,rgba(124,58,237,.18));
+  border-color:rgba(165,243,252,.9)}
+.btn:hover,.soc-btn:hover,nav.site a.cta:hover{border-color:rgba(207,250,254,.95);
+  box-shadow:inset 0 1px 0 rgba(207,250,254,.45),inset 0 0 20px rgba(34,211,238,.30),0 0 26px rgba(34,211,238,.35)}
+</style>
+<style id="holo-boxes">
+/* === HOLO PANELS: every content box is a projected glass screen === */
+.track,.mini-track,.place,.cbmd,.bio,.credits-group,.gudu-track,.gudu-player,.video-card,.catalog,.store-grid,.stat{
+  background-image:linear-gradient(180deg,rgba(165,243,252,.16),rgba(165,243,252,0) 42%),
+  repeating-linear-gradient(0deg,rgba(165,243,252,.045) 0 1px,transparent 1px 3px),
+  linear-gradient(135deg,rgba(34,211,238,.16),rgba(45,212,191,.09) 55%,rgba(124,58,237,.10));
+  background-color:rgba(180,240,255,.045);
+  border:1px solid rgba(103,232,249,.55);
+  box-shadow:inset 0 1px 0 rgba(207,250,254,.32),inset 0 0 18px rgba(34,211,238,.13),0 0 16px rgba(34,211,238,.10);
+  backdrop-filter:blur(8px) saturate(170%);-webkit-backdrop-filter:blur(8px) saturate(170%);
+  transition:border-color .35s ease,box-shadow .35s ease,background-color .35s ease,transform .35s ease}
+.bio,.credits-group,.catalog{border-radius:14px}
+.bio{padding:26px 30px}
+.credits-group{padding:24px 26px}
+.catalog{padding:24px 26px}
+@media (hover:hover) and (pointer:fine){
+  .track:hover,.mini-track:hover,.place:hover,.cbmd:hover,.bio:hover,.credits-group:hover,.gudu-track:hover,.video-card:hover,.catalog:hover,.store-grid:hover,.stat:hover{
+    border-color:rgba(207,250,254,.95);
+    background-color:rgba(190,245,255,.09);
+    box-shadow:inset 0 1px 0 rgba(207,250,254,.5),inset 0 0 26px rgba(34,211,238,.28),0 0 32px rgba(34,211,238,.32)}
+  .track:hover,.mini-track:hover,.place:hover,.gudu-track:hover,.video-card:hover{transform:translateY(-2px)}
+  .credit-row{transition:background-color .25s ease}
+  .credit-row:hover{background:rgba(103,232,249,.07)}
+}
+</style>
+<style id="mobile-player-fix">
+/* Phones: single-column cards so Spotify players render at full width instead of clipping */
+@media (max-width:680px){
+  .track-grid,.more-grid{grid-template-columns:1fr}
+}
+</style>
+<style id="holo-text">
+/* Credits boxes: inner text in the holographic cyan family to match the glass */
+.credits-group .credits-group-head h3{color:#eafcff;text-shadow:0 0 14px rgba(103,232,249,.45),0 0 3px rgba(103,232,249,.55)}
+.credits-group .credits-group-head span{color:#67e8f9;text-shadow:0 0 10px rgba(103,232,249,.5)}
+.credits-group .credit-role{color:#7ee7fc;text-shadow:0 0 8px rgba(103,232,249,.45)}
+.credits-group .credit-song{color:#f2feff}
+.credits-group .credit-song span{color:#a9c9dc}
+.credits-group .credit-year{color:#8fd8ec;text-shadow:0 0 10px rgba(103,232,249,.35)}
+.credits-group .credits-list{border-color:rgba(103,232,249,.28)}
+.credits-group .credit-row{border-bottom-color:rgba(103,232,249,.14)}
+</style>
+<style id="bg-texture">
+/* Deep black, textured: faint holo grid + projector glow + fine grain */
+body{
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(34,211,238,.07), rgba(34,211,238,0) 60%),
+    radial-gradient(900px 600px at 85% 110%, rgba(178,107,255,.05), rgba(178,107,255,0) 60%),
+    linear-gradient(rgba(103,232,249,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103,232,249,.045) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  background-size:auto,auto,44px 44px,44px 44px,140px 140px;
+  background-attachment:fixed;
+}
+</style>
+<style id="font-syncopate">
+/* Syncopate across all display type site-wide; Rajdhani remains for paragraph body copy */
+h1,h2,h3,h4,.btn,button,nav.site a,.chip-btn,.fact,.price{font-family:"Syncopate","Orbitron",sans-serif}
+nav.site a{letter-spacing:.05em}
+h2.sec-title{letter-spacing:.05em}
+</style>
+<style id="ticker-holo">
+/* Headline ticker restyled as a holographic projection bar */
+.ticker{
+  border-top:1px solid rgba(103,232,249,.55);
+  border-bottom:1px solid rgba(103,232,249,.55);
+  background-image:linear-gradient(180deg, rgba(165,243,252,.15), rgba(165,243,252,0) 46%),linear-gradient(135deg, rgba(34,211,238,.17), rgba(45,212,191,.09) 55%, rgba(14,116,233,.11));
+  background-color:rgba(8,20,32,.35);
+  box-shadow:inset 0 1px 0 rgba(207,250,254,.30), inset 0 -1px 0 rgba(103,232,249,.18), 0 0 18px rgba(34,211,238,.13);
+  backdrop-filter:blur(6px) saturate(160%);-webkit-backdrop-filter:blur(6px) saturate(160%);
+}
+.ticker span{color:#eafcff;text-shadow:0 0 12px rgba(34,211,238,.55)}
+.ticker b{color:#67e8f9;text-shadow:0 0 10px rgba(103,232,249,.7)}
+</style>
+<style id="ticker-projection">
+/* Ticker no longer scrolls: titles project one at a time with a hologram flicker */
+.ticker{text-align:center;position:relative}
+.ticker-track{display:block;animation:none;will-change:auto}
+.ticker .tick-item{display:none;font-family:"Syncopate","Orbitron",sans-serif;font-size:15px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#eafcff;padding:0;text-shadow:0 0 12px rgba(34,211,238,.55)}
+.ticker .tick-item b{color:#67e8f9;font-weight:400;text-shadow:0 0 10px rgba(103,232,249,.7);padding:0 14px}
+.ticker .tick-item.on{display:inline-block;animation:tickProject 3.8s ease-in-out both}
+@keyframes tickProject{0%{opacity:0;transform:scale(.965);filter:blur(3px) brightness(1.7)}10%{opacity:1;filter:blur(0) brightness(1.2)}16%{opacity:.72}22%{opacity:1;filter:brightness(1.05)}30%{opacity:.92}38%{opacity:1}84%{opacity:1}100%{opacity:0;transform:scale(1.012);filter:blur(2px) brightness(1.35)}}
+.ticker::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(165,243,252,.10) 50%,transparent 58%);background-size:260% 100%;animation:tickSheen 7.5s linear infinite;pointer-events:none}
+@keyframes tickSheen{from{background-position:130% 0}to{background-position:-130% 0}}
+@media (prefers-reduced-motion: reduce){.ticker .tick-item.on{animation:none}.ticker::after{animation:none}}
+</style>
+<style id="body-bold">
+/* Descriptions and article text: bold-faced, bright and clearly visible */
+section p:not(.price), section li, footer p{font-weight:600;color:#ece7ff !important}
+.sec-note{font-weight:700}
+</style>
+<style id="dec2-fixes">
+/* Dec 2: icy textured top banner + ticker grid, hologram button flicker, slimmer UI, listen-everywhere rows */
+nav.site{
+  background-color:#04070d;
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(34,211,238,.07), rgba(34,211,238,0) 60%),
+    linear-gradient(rgba(103,232,249,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103,232,249,.045) 1px, transparent 1px);
+  background-size:auto,44px 44px,44px 44px;
+  border-bottom:1px solid rgba(103,232,249,.55);
+  box-shadow:0 0 18px rgba(34,211,238,.12);
+  backdrop-filter:blur(8px) saturate(160%);-webkit-backdrop-filter:blur(8px) saturate(160%);
+}
+.ticker{
+  background-image:linear-gradient(rgba(103,232,249,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(103,232,249,.05) 1px,transparent 1px),linear-gradient(180deg, rgba(165,243,252,.15), rgba(165,243,252,0) 46%),linear-gradient(135deg, rgba(34,211,238,.17), rgba(45,212,191,.09) 55%, rgba(14,116,233,.11));
+  background-size:44px 44px,44px 44px,auto,auto;
+}
+@keyframes holoFlicker{
+  0%,100%{opacity:1;filter:brightness(1)}
+  3%{opacity:.82;filter:brightness(1.3)}
+  4.5%{opacity:1;filter:brightness(1)}
+  38%{opacity:1}
+  39%{opacity:.92;filter:brightness(1.15)}
+  40.5%{opacity:1;filter:brightness(1)}
+  71%{opacity:.88}
+  72.5%{opacity:1}
+}
+.btn{animation:holoFlicker 4.6s linear infinite}
+.btn.primary{animation-duration:3.8s}
+.gp-btn{animation-duration:5.4s}
+.listen-btn{animation-duration:5.1s}
+@media (prefers-reduced-motion: reduce){.btn{animation:none}}
+section{padding:54px 0}
+.sec-title{font-size:clamp(31px,4.3vw,45px)}
+.hero-name{font-size:clamp(58px,8.6vw,112px)}
+.track{padding:14px;gap:14px}
+.mini-track{padding:13px 15px}
+.btn{min-height:42px;padding:10px 18px;font-size:14px}
+.listen-row{margin-top:10px}
+.listen-btn{min-height:36px;padding:7px 14px;font-size:13px}
+</style>
+
+<style id="merch-page">
+.merch-hero{padding:64px 0 8px}
+.merch-note{max-width:640px}
+.free-chip{display:inline-block;margin-top:14px;padding:8px 16px;border:1px solid rgba(103,232,249,.55);border-radius:999px;color:#a5f3fc;font-weight:700;font-size:14px;background:rgba(34,211,238,.08)}
+.mini-track .cat{color:#67e8f9}
+.how{max-width:720px}
+.mockup{width:100%;border-radius:10px;border:1px solid rgba(103,232,249,.4);display:block;margin-bottom:12px}
+.swatches{display:flex;gap:8px;margin-top:12px;align-items:center;flex-wrap:wrap}
+.sw{width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;padding:0}
+.sw.on{border-color:#67e8f9;box-shadow:0 0 10px rgba(34,211,238,.65)}
+.sw-label{font-size:13px;color:#a5f3fc;font-weight:700;margin-right:2px}
+</style>
+<style id="merch-pink">
+/* Merch reskin (Joey, Dec 2): pinkish white, no EQ bars, soft pink fog for movement */
+:root{--bg:#fff7fa;--bg2:#ffedf4;--ink:#47263a;--muted:#96617e;--faint:#c093aa;--line:rgba(219,112,165,.38);--surface:rgba(255,255,255,.78);--accent:#e7549a;--accent2:#d63384}
+html{background:#fff7fa}
+body{background-color:#fff7fa;color:var(--ink);
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(255,150,195,.20), rgba(255,150,195,0) 60%),
+    radial-gradient(900px 600px at 85% 110%, rgba(255,190,220,.16), rgba(255,190,220,0) 60%),
+    linear-gradient(rgba(219,112,165,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(219,112,165,.055) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  background-size:auto,auto,44px 44px,44px 44px,140px 140px;
+  background-attachment:fixed;}
+body::before{content:"";position:fixed;inset:-12%;z-index:2;pointer-events:none;
+  background:radial-gradient(700px 340px at 18% 26%, rgba(255,170,210,.16), rgba(255,170,210,0) 70%),radial-gradient(900px 420px at 82% 68%, rgba(255,210,230,.13), rgba(255,210,230,0) 70%);
+  animation:merchFogA 85s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:-12%;z-index:2;pointer-events:none;
+  background:radial-gradient(560px 280px at 62% 18%, rgba(255,255,255,.20), rgba(255,255,255,0) 70%),radial-gradient(760px 360px at 30% 82%, rgba(255,170,210,.11), rgba(255,170,210,0) 70%);
+  animation:merchFogB 115s ease-in-out infinite alternate}
+@keyframes merchFogA{from{transform:translate3d(-2.2%,-1.2%,0) scale(1.03)}to{transform:translate3d(2.4%,1.4%,0) scale(1.07)}}
+@keyframes merchFogB{from{transform:translate3d(2.0%,1.0%,0) scale(1.06)}to{transform:translate3d(-2.4%,-1.4%,0) scale(1.02)}}
+@media (prefers-reduced-motion: reduce){body::before,body::after{animation:none}}
+.mini-track h3::after{content:none !important;animation:none !important}
+nav.site{background:rgba(255,247,250,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.site a{color:#7c3f5f}
+.hero-kicker{color:#d63384}
+.mini-track{background:linear-gradient(180deg,rgba(255,255,255,.90),rgba(255,238,245,.82));border-color:rgba(219,112,165,.35)}
+.mini-track:hover{border-color:rgba(231,84,154,.75)}
+.mini-track h3{color:#47263a}
+.mini-track p{color:#7c5468}
+.fact{background:rgba(231,84,154,.12);color:#a03d6d}
+.mini-track .cat{color:#d63384}
+.mockup{border-color:rgba(219,112,165,.35)}
+.chip-btn{background:rgba(255,255,255,.75);color:#7c3f5f;border-color:rgba(219,112,165,.45)}
+.chip-btn[aria-pressed="true"]{background:#e7549a;color:#fff;border-color:#e7549a}
+.free-chip{border-color:rgba(231,84,154,.55);color:#c22b78;background:rgba(231,84,154,.08)}
+.sw{width:32px;height:32px;border-color:rgba(255,255,255,.95);box-shadow:0 1px 5px rgba(160,61,109,.35)}
+.sw.on{border-color:#e7549a;box-shadow:0 0 0 2px #fff,0 0 12px rgba(231,84,154,.55)}
+.sw-label{color:#a03d6d}
+.btn{background:rgba(255,255,255,.8);color:#a03d6d;border-color:rgba(219,112,165,.55)}
+footer{color:#96617e}
+</style>
+<style id="merch-minimal">
+.btn{border-radius:999px}
+@media (max-width:680px){
+  nav.site .wrap{justify-content:center;flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+  nav.site a{padding:8px 9px;font-size:12.5px;min-height:36px}
+}
+</style>
+<style id="merch-dark">
+/* Merch darkening (Joey, Dec 2): same pink family, deeper ground, black glassy text */
+:root{--bg:#fbe9f1;--bg2:#f6d3e2;--ink:#150309;--muted:#5b2c42;--faint:#8a5570;
+  --line:rgba(190,80,135,.48);--surface:rgba(253,228,238,.88)}
+html{background:#fbe9f1}
+body{background-color:#fbe9f1;color:#150309;
+  background-image:
+    radial-gradient(1100px 520px at 50% -80px, rgba(255,130,185,.26), rgba(255,130,185,0) 60%),
+    radial-gradient(900px 600px at 85% 110%, rgba(255,170,210,.20), rgba(255,170,210,0) 60%),
+    linear-gradient(rgba(190,80,135,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,80,135,.07) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E")}
+h1,h2,h3,.sec-title,.mini-track h3{color:#0d0208;
+  text-shadow:0 1px 0 rgba(255,255,255,.5),0 2px 12px rgba(214,51,132,.18)}
+.mini-track{background:linear-gradient(180deg,rgba(253,232,241,.95),rgba(247,203,222,.90));
+  border-color:rgba(190,80,135,.45)}
+.mini-track p{color:#45202f}
+nav.site{background:rgba(250,226,238,.92)}
+nav.site a{color:#2a0a1a}
+.fact,.price{color:#150309}
+</style>
+<style id="merch-dark-fix">
+/* Merch contrast fix (Dec 2): kill the pale chrome h1 + the near-white paragraph rule on this page */
+.hero-name{background:none !important;-webkit-background-clip:initial !important;background-clip:initial !important;
+  -webkit-text-fill-color:#0d0208;color:#0d0208;animation:none}
+body p{color:#3d1a2a !important}
+.hero-kicker{color:#d63384 !important}
+.mini-track p{color:#3d1a2a !important}
+footer,footer p{color:#3d1a2a !important}
+</style>
+<style id="merch-dark-fix2">
+/* Merch contrast fix round 2 (Dec 2): outrank the body-bold near-white rule + the h1 chrome rule */
+h1.hero-name{color:#0d0208 !important;-webkit-text-fill-color:#0d0208 !important;background:none !important;
+  -webkit-background-clip:initial !important;background-clip:initial !important;animation:none !important}
+body section p:not(.price){color:#3d1a2a !important}
+body section li{color:#3d1a2a !important}
+body section .mini-track p{color:#3d1a2a !important}
+.hero-kicker{color:#d63384 !important}
+</style>
+</head>
+<body>
+
+<nav class="site" aria-label="Sections">
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="index.html#music">Music</a>
+    <a href="story.html">Story</a>
+    <a href="index.html#placements">Placements</a>
+    <a href="index.html#credits">Credits</a>
+    <a href="index.html#videos">Videos</a>
+    
+    <a href="merch.html" aria-current="page">Merch</a>
+    <a class="cta" href="index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="merch-hero">
+  <div class="wrap">
+    <p class="hero-kicker">Joey Flats · Official Merch</p>
+    <h1 class="hero-name display">Merch<span>.</span></h1>
+    <p class="hero-sub merch-note">Printed when you order — nothing is stocked in advance, nothing is wasted, and not a cent is spent until a fan actually wants a piece. The shop opens soon; every design below is ready to go.</p>
+    <span class="free-chip">Every order ships with a free sticker</span>
+  </div>
+</header>
+
+<main>
+<section id="merch">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter merch">
+      <button type="button" class="chip-btn" data-filter="all" aria-pressed="true">Everything</button>
+      <button type="button" class="chip-btn" data-filter="shirts" aria-pressed="false">Shirts</button>
+      <button type="button" class="chip-btn" data-filter="hats" aria-pressed="false">Hats</button>
+      <button type="button" class="chip-btn" data-filter="sweatpants" aria-pressed="false">Sweatpants</button>
+      <button type="button" class="chip-btn" data-filter="jackets" aria-pressed="false">Jackets</button>
+      <button type="button" class="chip-btn" data-filter="dog" aria-pressed="false">Dog Clothes</button>
+      <button type="button" class="chip-btn" data-filter="posters" aria-pressed="false">Posters</button>
+      <button type="button" class="chip-btn" data-filter="stickers" aria-pressed="false">Stickers</button>
+    </div>
+    <div class="more-grid" id="merchGrid">
+            <article class="mini-track" data-cat="shirts">
+        <img class="mockup" src="merch-assets/mockup-tee-allineed-front.webp" alt="All I Need tee — front, pop-art cover">
+        <img class="mockup" src="merch-assets/mockup-tee-allineed-back2.webp" alt="All I Need tee — back, chorus in glowing display type">
+        <h3>All I Need Tee</h3>
+        <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
+        <p>The pop-art cover up front, the chorus down the back: “All I need is your loving…”</p>
+        <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-allineed-front.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-allineed-white.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-allineed-icy.webp"></button></div>
+      </article>
+<article class="mini-track" data-cat="shirts">
+        <img class="mockup" src="merch-assets/mockup-tee-cbmd-front.webp" alt="Can’t Bring Me Down tee — front">
+        <h3>Can’t Bring Me Down Tee</h3>
+        <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
+        <p>The refusal-to-fold anthem across the chest. Heavyweight tee, printed when you order.</p>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-cbmd-front.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-cbmd-white.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-cbmd-icy.webp"></button></div>
+      </article>
+      <article class="mini-track" data-cat="shirts">
+        <img class="mockup" src="merch-assets/mockup-tee-itt-white.webp" alt="It Takes Time tee in white — hourglass cover art">
+        <h3>It Takes Time Tee</h3>
+        <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
+        <p>The hourglass album art, front and center. Every skull and flower, exactly as released.</p>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-tee-itt-white.webp"></button><button type="button" class="sw" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-tee-itt-black.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-tee-itt-icy.webp"></button></div>
+      </article>
+      <article class="mini-track" data-cat="shirts"><img class="mockup" src="merch-assets/mockup-tee-gudu.webp" alt="Gūdu tee — black, embroidered panda with blue umbrella" loading="lazy">
+        
+        <h3>Gūdu — Lonely Lofi Tee</h3>
+        <div class="facts"><span class="fact cat">Shirts</span><span class="fact">Made to order</span></div>
+        <p>The lofi alias gets its own shirt. Soft print, late-night colors.</p>
+      </article>
+      <article class="mini-track" data-cat="hats"><img class="mockup" src="merch-assets/mockup-cap-gudu.webp" alt="Gūdu embroidered cap — black with pink lettering" loading="lazy">
+        
+        <h3>Gūdu Embroidered Cap</h3>
+        <div class="facts"><span class="fact cat">Hats</span><span class="fact">Made to order</span></div>
+        <p>Icy thread on black. The macron is stitched, not printed — it is not going anywhere.</p>
+      </article>
+      <article class="mini-track" data-cat="hats">
+        <img class="mockup" src="merch-assets/mockup-cap-black.webp" alt="Joey Flats logo snapback in black, icy blue, white and purple">
+        <h3>Joey Flats Snapback</h3>
+        <div class="facts"><span class="fact cat">Hats</span><span class="fact">Made to order</span></div>
+        <p>The logo hit, clean and simple. One size, structured crown.</p>
+      <div class="swatches"><span class="sw-label">Color:</span><button type="button" class="sw on" style="background:#141414" aria-label="Black" data-img="merch-assets/mockup-cap-black.webp"></button><button type="button" class="sw" style="background:#a8d8f0" aria-label="Icy Blue" data-img="merch-assets/mockup-cap-icy.webp"></button><button type="button" class="sw" style="background:#f2f2f2" aria-label="White" data-img="merch-assets/mockup-cap-white.webp"></button><button type="button" class="sw" style="background:#5b2a86" aria-label="Purple" data-img="merch-assets/mockup-cap-purple.webp"></button></div>
+      </article>
+      <article class="mini-track" data-cat="sweatpants"><img class="mockup" src="merch-assets/mockup-sweats-lonelylofi.webp" alt="Lonely Lofi sweatpants — charcoal with panda embroidery" loading="lazy">
+        
+        <h3>Lonely Lofi Sweatpants</h3>
+        <div class="facts"><span class="fact cat">Sweatpants</span><span class="fact">Made to order</span></div>
+        <p>Studio uniform. Small Gūdu mark down the leg, fleece inside.</p>
+      </article>
+      <article class="mini-track" data-cat="sweatpants"><img class="mockup" src="merch-assets/mockup-sweats-itt.webp" alt="It Takes Time sweatpants — black with gold leg lettering" loading="lazy">
+        
+        <h3>It Takes Time Sweatpants</h3>
+        <div class="facts"><span class="fact cat">Sweatpants</span><span class="fact">Made to order</span></div>
+        <p>Hourglass hit at the pocket. For the days that take their time.</p>
+      </article>
+      <article class="mini-track" data-cat="jackets">
+        <img class="mockup" src="merch-assets/mockup-jacket-sleep.webp" alt="Sleep bomber jacket — royal blue satin, back print">
+        <h3>Sleep Bomber</h3>
+        <div class="facts"><span class="fact cat">Jackets</span><span class="fact">Made to order</span></div>
+        <p>Royal-blue satin with the Sleep artwork — crescent moon, drifting Z's — printed straight across the back.</p>
+      </article>
+      <article class="mini-track" data-cat="jackets"><img class="mockup" src="merch-assets/mockup-jacket-cbmd.webp" alt="Can’t Bring Me Down windbreaker — back print" loading="lazy">
+        
+        <h3>Can’t Bring Me Down Windbreaker</h3>
+        <div class="facts"><span class="fact cat">Jackets</span><span class="fact">Made to order</span></div>
+        <p>Reflective chest mark. Built for Staten Island weather and worse.</p>
+      </article>
+      <article class="mini-track" data-cat="dog"><img class="mockup" src="merch-assets/mockup-dog-tee-moose.webp" alt="Moose Club dog tee — worn by a happy brown dog" loading="lazy">
+        
+        <h3>Moose Club Dog Tee</h3>
+        <div class="facts"><span class="fact cat">Dog Clothes</span><span class="fact">Made to order</span></div>
+        <p>Named for the studio’s head of security. Your dog joins the club.</p>
+      </article>
+      <article class="mini-track" data-cat="dog"><img class="mockup" src="merch-assets/mockup-dog-bandana.webp" alt="Gūdu panda dog bandana — navy, on a fluffy white dog" loading="lazy">
+        
+        <h3>Gūdu Panda Dog Bandana</h3>
+        <div class="facts"><span class="fact cat">Dog Clothes</span><span class="fact">Made to order</span></div>
+        <p>The panda with the blue umbrella, sized for a very good dog.</p>
+      </article>
+      <article class="mini-track" data-cat="posters"><img class="mockup" src="merch-assets/mockup-poster-itt.webp" alt="It Takes Time cover poster — framed" loading="lazy">
+        
+        <h3>It Takes Time — Cover Poster</h3>
+        <div class="facts"><span class="fact cat">Posters</span><span class="fact">Made to order</span></div>
+        <p>The album cover at poster size. Hourglass, skulls, flowers.</p>
+      </article>
+      <article class="mini-track" data-cat="posters"><img class="mockup" src="merch-assets/mockup-poster-feel.webp" alt="feel cover poster — framed" loading="lazy">
+        
+        <h3>feel — Gūdu Cover Poster</h3>
+        <div class="facts"><span class="fact cat">Posters</span><span class="fact">Made to order</span></div>
+        <p>The neon night street from the feel cover. The lofi wall piece.</p>
+      </article>
+      <article class="mini-track" data-cat="stickers"><img class="mockup" src="merch-assets/mockup-stickers-holo.webp" alt="Hologram sticker pack — JF, panda, hourglass, bolt, Joey Flats and Gūdu" loading="lazy">
+        
+        <h3>Hologram Sticker Pack</h3>
+        <div class="facts"><span class="fact cat">Stickers</span><span class="fact">Made to order</span></div>
+        <p>Five holographic stickers — logo, hourglass, panda, and both wordmarks. Holographic, obviously.</p>
+      </article>
+      <article class="mini-track" data-cat="stickers"><img class="mockup" src="merch-assets/mockup-sticker-stan.webp" alt="Mister Stan die-cut sticker — black cat in gold sunglasses" loading="lazy">
+        
+        <h3>Mister Stan Sticker</h3>
+        <div class="facts"><span class="fact cat">Stickers</span><span class="fact">Made to order</span></div>
+        <p>The cat. As a sticker. He would approve, slowly.</p>
+      </article>
+    </div>
+    <div class="bio how" style="margin-top:28px">
+      <h3>How it works</h3>
+      <p>Every piece is made to order: you place an order, it gets printed, and it ships straight to you. No stock sitting in a closet, no money spent upfront — and a free sticker rides along in every package. Follow <a href="https://www.instagram.com/joey_flats_" target="_blank" rel="noopener">@joey_flats_</a> for the opening drop.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Joey Flats · All rights reserved — artwork, designs and content may not be reproduced without permission · <a href="index.html">Back to joeyflats.online</a></p>
+  </div>
+</footer>
+
+<script data-goatcounter="https://joeyflats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.chip-btn[data-filter]'),cards=document.querySelectorAll('#merchGrid .mini-track');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed','true');
+    var f=b.getAttribute('data-filter');
+    cards.forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-cat')===f)?'':'none';});
+  });});
+})();
+</script>
+<script id="merch-swatches-js">
+(function(){
+  document.querySelectorAll('.swatches').forEach(function(sw){
+    var card=sw.closest('article'); if(!card) return;
+    var img=card.querySelector('img.mockup'); if(!img) return;
+    sw.querySelectorAll('.sw').forEach(function(b){
+      b.addEventListener('click',function(){
+        sw.querySelectorAll('.sw').forEach(function(x){x.classList.remove('on');});
+        b.classList.add('on');
+        var src=b.getAttribute('data-img'); if(src) img.src=src;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
