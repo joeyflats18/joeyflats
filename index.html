@@ -895,6 +895,25 @@ details.cred-fold[open ]>summary::after{content:"–"}
 .mc-form input[type=email]::placeholder{color:inherit;opacity:.55}
 .mc-hp{position:absolute;left:-5000px}
 </style>
+
+<style id="dec23-debug-fixes">
+/* Dec 23, 2026 debug round (Rio): hero hair clipping, anchor offset, price spacing, footer logo */
+/* Hero slides: anchor every slide to the very top so the site crop never takes the top of Joey's hair.
+   Slide 2's source photo already runs to the top of its frame, so it shows whole (contain, on black)
+   instead of being wide-cropped further. */
+.hero-slides img{object-position:50% 0%}
+.hero-slides img:nth-child(1){object-position:47% 0%}
+.hero-slides img:nth-child(2){object-position:50% 0%;object-fit:contain;background:#000}
+.hero-slides img:nth-child(3){object-position:64% 0%}
+.hero-slides img:nth-child(4){object-position:47% 0%}
+/* Anchor jumps: keep section headings clear of the sticky nav */
+section[id],footer[id]{scroll-margin-top:84px}
+/* Store prices: real gap before the small print */
+.price small{margin-left:7px}
+/* Footer emblem: keep it inside the page edges at every width */
+.foot-logo{overflow:hidden;padding-left:16px;padding-right:16px}
+.foot-logo img{max-width:80vw;height:auto;max-height:88px}
+</style>
 </head>
 <body>
 
@@ -1091,14 +1110,14 @@ details.cred-fold[open ]>summary::after{content:"–"}
   <div class="wrap">
     <div class="sec-line" aria-hidden="true"></div>
     <div id="thisweek">
-      <div class="tw-head"><h3>This Week&rsquo;s Placements</h3><span class="fact tw-week">Week of Dec 2 – Dec 8, 2026</span></div>
+      <div class="tw-head"><h3>This Week&rsquo;s Placements</h3><span class="fact tw-week">Week of Dec 16 – Dec 22, 2026</span></div>
       <div class="tw-list">
-      <div class="tw-row"><span class="tw-song">Go!</span><span class="tw-outlet">hearthis.at</span><span class="tw-detail">#11 in the Top 30 chart</span><span class="fact tw-date">Dec 6</span></div>
-      <div class="tw-row"><span class="tw-song">Go! · Can’t Bring Me Down · All I Need · Since You Left · my demons · NO PROBLEM · NIGHTMARE · Sleep · WIPE OUT · All Night</span><span class="tw-outlet">KracRadio</span><span class="tw-detail">all ten approved for rotation, on air now</span><span class="fact tw-date">Dec 6</span></div>
-      <div class="tw-row"><span class="tw-song">NIGHTMARE · TOOK ME FOR GRANTED · my demons</span><span class="tw-outlet">SubmitMusic.ca</span><span class="tw-detail">added to the playlists — Disco, Indie Rock, Trap</span><span class="fact tw-date">Dec 5</span></div>
-      <div class="tw-row"><span class="tw-song">Friday · feel · apologize (Gūdu)</span><span class="tw-outlet">SubmitMusic.ca</span><span class="tw-detail">added to the playlists — Chillhop, Instrumentals, Lo-Fi, Jazz & Soul</span><span class="fact tw-date">Dec 5</span></div>
-      <div class="tw-row"><span class="tw-song">10 Joey Flats tracks</span><span class="tw-outlet">AISA Radio — Japan</span><span class="tw-detail">published and broadcasting</span><span class="fact tw-date">Dec 4</span></div>
-      <div class="tw-row"><span class="tw-song">All I Need</span><span class="tw-outlet">KlipZi City</span><span class="tw-detail">picked for the game soundtrack</span><span class="fact tw-date">Dec 2</span></div>
+      <div class="tw-row"><span class="tw-song">Sleep</span><span class="tw-outlet">Indie for the underground lovers</span><span class="tw-detail">added to the Spotify playlist</span><span class="fact tw-date">Dec 20</span></div>
+      <div class="tw-row"><span class="tw-song">NO PROBLEM · burn out! · blue wraith · my demons</span><span class="tw-outlet">GetMusicAds</span><span class="tw-detail">placed — Trap Bangers 2026, Late Night Vibes, Weekly Dose of Rap, Pop Rap Essentials</span><span class="fact tw-date">Dec 21</span></div>
+      <div class="tw-row"><span class="tw-song">TOOK ME FOR GRANTED · All Night · WIPE OUT</span><span class="tw-outlet">SubmitMusic.ca</span><span class="tw-detail">added to the playlists</span><span class="fact tw-date">Dec 19</span></div>
+      <div class="tw-row"><span class="tw-song">All I Need</span><span class="tw-outlet">BTD Radio</span><span class="tw-detail">aired on New Music Monday</span><span class="fact tw-date">Dec 21</span></div>
+      <div class="tw-row"><span class="tw-song">my demons</span><span class="tw-outlet">DJBEDTYME357 · 88.1 WESU</span><span class="tw-detail">featured on The A&amp;R Report</span><span class="fact tw-date">Dec 21</span></div>
+      <div class="tw-row"><span class="tw-song">NO PROBLEM · NIGHTMARE</span><span class="tw-outlet">AISA Radio ALPS</span><span class="tw-detail">broadcast plays reported</span><span class="fact tw-date">Dec 22</span></div>
       </div>
       <p class="tw-note">Refreshed every week with the latest confirmed adds, rotations and features.</p>
     </div>
